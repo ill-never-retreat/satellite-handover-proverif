@@ -1,0 +1,978 @@
+{
+  "operations": {
+    "weights_us": {
+      "H": 0.9982691408829983,
+      "XOR": 2.1749832263363382,
+      "mod": 0.2519742091833674,
+      "MAC": 3.1696944118915553,
+      "SE": 5.442076518984171,
+      "PM": 40.71309304971989,
+      "PA": 17.17404513888889,
+      "SA": 0.33590831581268815
+    },
+    "counts": {
+      "Proposed.mobile": {
+        "MAC": 4,
+        "SE": 1
+      },
+      "Proposed.target": {
+        "mod": 1,
+        "MAC": 6,
+        "SE": 1
+      },
+      "AHA-BV.mobile": {
+        "PM": 1,
+        "H": 5
+      },
+      "AHA-BV.target": {
+        "PM": 2,
+        "H": 3
+      },
+      "LPHA.mobile": {
+        "PM": 4,
+        "PA": 2,
+        "SA": 3,
+        "H": 16,
+        "mod": 4,
+        "XOR": 7
+      },
+      "LPHA.target": {
+        "PM": 6,
+        "PA": 3,
+        "SA": 1,
+        "H": 16,
+        "mod": 4,
+        "XOR": 7
+      }
+    },
+    "estimates_us": {
+      "Proposed.mobile": 18.120854166550394,
+      "Proposed.target": 24.71221719951687,
+      "AHA-BV.mobile": 45.70443875413488,
+      "AHA-BV.target": 84.42099352208876,
+      "LPHA.mobile": 230.4132730993112,
+      "LPHA.target": 328.3416877060145
+    },
+    "control_bits": {
+      "Proposed.mobile": 872,
+      "Proposed.target": 0,
+      "AHA-BV.mobile": 192,
+      "AHA-BV.target": 1064,
+      "LPHA.mobile": 1416,
+      "LPHA.target": 904
+    }
+  },
+  "encoding": [
+    {
+      "m": 2,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 64.212,
+        "router_activation": 16.608,
+        "target_crypto": 23.741
+      },
+      "cost": {
+        "preparation_material_bits": 320,
+        "activation_material_bits": 320,
+        "gateway_to_serving_bits": 2008,
+        "serving_to_router_bits": 1360,
+        "preparation_control_bits": 4480,
+        "activation_control_bits": 712,
+        "router_cache_encoded_bytes": 102,
+        "amortized_control_bits_one_success": 5192,
+        "amortized_control_bits_all_candidates": 2952.0
+      }
+    },
+    {
+      "m": 2,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 37.595,
+        "router_activation": 16.7715,
+        "target_crypto": 18.8376
+      },
+      "cost": {
+        "preparation_material_bits": 768,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 2456,
+        "serving_to_router_bits": 1808,
+        "preparation_control_bits": 5376,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 158,
+        "amortized_control_bits_one_success": 6152,
+        "amortized_control_bits_all_candidates": 3464.0
+      }
+    },
+    {
+      "m": 3,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 78.475,
+        "router_activation": 17.004900000000003,
+        "target_crypto": 24.0628
+      },
+      "cost": {
+        "preparation_material_bits": 480,
+        "activation_material_bits": 480,
+        "gateway_to_serving_bits": 2400,
+        "serving_to_router_bits": 1752,
+        "preparation_control_bits": 5264,
+        "activation_control_bits": 872,
+        "router_cache_encoded_bytes": 151,
+        "amortized_control_bits_one_success": 6136,
+        "amortized_control_bits_all_candidates": 2626.666666666667
+      }
+    },
+    {
+      "m": 3,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 39.362,
+        "router_activation": 16.890400000000003,
+        "target_crypto": 18.9362
+      },
+      "cost": {
+        "preparation_material_bits": 1152,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 3072,
+        "serving_to_router_bits": 2424,
+        "preparation_control_bits": 6608,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 235,
+        "amortized_control_bits_one_success": 7384,
+        "amortized_control_bits_all_candidates": 2978.6666666666665
+      }
+    },
+    {
+      "m": 4,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 93.887,
+        "router_activation": 17.233900000000002,
+        "target_crypto": 24.5177
+      },
+      "cost": {
+        "preparation_material_bits": 640,
+        "activation_material_bits": 640,
+        "gateway_to_serving_bits": 2792,
+        "serving_to_router_bits": 2144,
+        "preparation_control_bits": 6048,
+        "activation_control_bits": 1032,
+        "router_cache_encoded_bytes": 200,
+        "amortized_control_bits_one_success": 7080,
+        "amortized_control_bits_all_candidates": 2544.0
+      }
+    },
+    {
+      "m": 4,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 41.617,
+        "router_activation": 16.7167,
+        "target_crypto": 20.289
+      },
+      "cost": {
+        "preparation_material_bits": 1536,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 3688,
+        "serving_to_router_bits": 3040,
+        "preparation_control_bits": 7840,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 312,
+        "amortized_control_bits_one_success": 8616,
+        "amortized_control_bits_all_candidates": 2736.0
+      }
+    },
+    {
+      "m": 5,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 110.755,
+        "router_activation": 16.7513,
+        "target_crypto": 24.4318
+      },
+      "cost": {
+        "preparation_material_bits": 800,
+        "activation_material_bits": 800,
+        "gateway_to_serving_bits": 3184,
+        "serving_to_router_bits": 2536,
+        "preparation_control_bits": 6832,
+        "activation_control_bits": 1192,
+        "router_cache_encoded_bytes": 249,
+        "amortized_control_bits_one_success": 8024,
+        "amortized_control_bits_all_candidates": 2558.4
+      }
+    },
+    {
+      "m": 5,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 43.216,
+        "router_activation": 16.5308,
+        "target_crypto": 18.9725
+      },
+      "cost": {
+        "preparation_material_bits": 1920,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 4304,
+        "serving_to_router_bits": 3656,
+        "preparation_control_bits": 9072,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 389,
+        "amortized_control_bits_one_success": 9848,
+        "amortized_control_bits_all_candidates": 2590.4
+      }
+    },
+    {
+      "m": 6,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 129.213,
+        "router_activation": 16.5715,
+        "target_crypto": 24.204900000000002
+      },
+      "cost": {
+        "preparation_material_bits": 960,
+        "activation_material_bits": 960,
+        "gateway_to_serving_bits": 3576,
+        "serving_to_router_bits": 2928,
+        "preparation_control_bits": 7616,
+        "activation_control_bits": 1352,
+        "router_cache_encoded_bytes": 298,
+        "amortized_control_bits_one_success": 8968,
+        "amortized_control_bits_all_candidates": 2621.333333333333
+      }
+    },
+    {
+      "m": 6,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 45.534,
+        "router_activation": 16.5024,
+        "target_crypto": 18.990599999999997
+      },
+      "cost": {
+        "preparation_material_bits": 2304,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 4920,
+        "serving_to_router_bits": 4272,
+        "preparation_control_bits": 10304,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 466,
+        "amortized_control_bits_one_success": 11080,
+        "amortized_control_bits_all_candidates": 2493.333333333333
+      }
+    },
+    {
+      "m": 8,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 164.369,
+        "router_activation": 16.9219,
+        "target_crypto": 24.527099999999997
+      },
+      "cost": {
+        "preparation_material_bits": 1280,
+        "activation_material_bits": 1280,
+        "gateway_to_serving_bits": 4360,
+        "serving_to_router_bits": 3712,
+        "preparation_control_bits": 9184,
+        "activation_control_bits": 1672,
+        "router_cache_encoded_bytes": 396,
+        "amortized_control_bits_one_success": 10856,
+        "amortized_control_bits_all_candidates": 2820.0
+      }
+    },
+    {
+      "m": 8,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 50.637,
+        "router_activation": 16.6772,
+        "target_crypto": 18.8038
+      },
+      "cost": {
+        "preparation_material_bits": 3072,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 6152,
+        "serving_to_router_bits": 5504,
+        "preparation_control_bits": 12768,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 620,
+        "amortized_control_bits_one_success": 13544,
+        "amortized_control_bits_all_candidates": 2372.0
+      }
+    },
+    {
+      "m": 10,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 200.387,
+        "router_activation": 17.154400000000003,
+        "target_crypto": 24.994
+      },
+      "cost": {
+        "preparation_material_bits": 1600,
+        "activation_material_bits": 1600,
+        "gateway_to_serving_bits": 5144,
+        "serving_to_router_bits": 4496,
+        "preparation_control_bits": 10752,
+        "activation_control_bits": 1992,
+        "router_cache_encoded_bytes": 494,
+        "amortized_control_bits_one_success": 12744,
+        "amortized_control_bits_all_candidates": 3067.2
+      }
+    },
+    {
+      "m": 10,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 55.28,
+        "router_activation": 16.6635,
+        "target_crypto": 19.2372
+      },
+      "cost": {
+        "preparation_material_bits": 3840,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 7384,
+        "serving_to_router_bits": 6736,
+        "preparation_control_bits": 15232,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 774,
+        "amortized_control_bits_one_success": 16008,
+        "amortized_control_bits_all_candidates": 2299.2
+      }
+    },
+    {
+      "m": 16,
+      "arm": "crt",
+      "timings_us": {
+        "gateway_prepare": 329.723,
+        "router_activation": 17.300099999999997,
+        "target_crypto": 25.613799999999998
+      },
+      "cost": {
+        "preparation_material_bits": 2560,
+        "activation_material_bits": 2560,
+        "gateway_to_serving_bits": 7496,
+        "serving_to_router_bits": 6848,
+        "preparation_control_bits": 15456,
+        "activation_control_bits": 2952,
+        "router_cache_encoded_bytes": 788,
+        "amortized_control_bits_one_success": 18408,
+        "amortized_control_bits_all_candidates": 3918.0
+      }
+    },
+    {
+      "m": 16,
+      "arm": "encrypted_bundle",
+      "timings_us": {
+        "gateway_prepare": 64.162,
+        "router_activation": 16.9821,
+        "target_crypto": 18.8293
+      },
+      "cost": {
+        "preparation_material_bits": 6144,
+        "activation_material_bits": 384,
+        "gateway_to_serving_bits": 11080,
+        "serving_to_router_bits": 10432,
+        "preparation_control_bits": 22624,
+        "activation_control_bits": 776,
+        "router_cache_encoded_bytes": 1236,
+        "amortized_control_bits_one_success": 23400,
+        "amortized_control_bits_all_candidates": 2190.0
+      }
+    }
+  ],
+  "matched": {
+    "arms": {
+      "CRT": {
+        "normal": {
+          "T_A": {
+            "n": 5000,
+            "mean": 22.760294599999998,
+            "p95": 59.42664,
+            "p99": 59.683221
+          },
+          "T_S": {
+            "n": 5000,
+            "mean": 22.78543738,
+            "p95": 59.456734999999995,
+            "p99": 59.71553
+          },
+          "T_R": {
+            "n": 5000,
+            "mean": 33.27360882,
+            "p95": 69.945615,
+            "p99": 70.206337
+          },
+          "control": {
+            "n": 5000,
+            "mean": 6388.16,
+            "p95": 6388.16,
+            "p99": 6388.16
+          },
+          "N": 5000,
+          "accepted_without_return": 0
+        },
+        "loss": {
+          "T_A": {
+            "n": 4802,
+            "mean": 131.91394987505205,
+            "p95": 318.548945,
+            "p99": 319.279991
+          },
+          "T_S": {
+            "n": 4802,
+            "mean": 131.94128873386092,
+            "p95": 318.57597499999997,
+            "p99": 319.310994
+          },
+          "T_R": {
+            "n": 4692,
+            "mean": 204.0309083759591,
+            "p95": 329.484615,
+            "p99": 346.606567
+          },
+          "control": {
+            "n": 5000,
+            "mean": 12890.296000000002,
+            "p95": 16916.16,
+            "p99": 61220.16
+          },
+          "N": 5000,
+          "accepted_without_return": 110
+        },
+        "withdrawal": {
+          "T_A": {
+            "n": 4621,
+            "mean": 216.99174409846353,
+            "p95": 301.058973,
+            "p99": 308.0625962
+          },
+          "T_S": {
+            "n": 4621,
+            "mean": 217.01742944795498,
+            "p95": 301.081073,
+            "p99": 308.0882362
+          },
+          "T_R": {
+            "n": 4621,
+            "mean": 227.50561163795714,
+            "p95": 311.568873,
+            "p99": 318.5758162
+          },
+          "control": {
+            "n": 5000,
+            "mean": 11170.072000000004,
+            "p95": 11652.16,
+            "p99": 11652.16
+          },
+          "N": 5000,
+          "accepted_without_return": 0
+        },
+        "all": {
+          "T_A": {
+            "n": 14423,
+            "mean": 121.33197738189003,
+            "p95": 296.2766846,
+            "p99": 319.000644
+          },
+          "T_S": {
+            "n": 14423,
+            "mean": 121.35802515974486,
+            "p95": 296.3019446,
+            "p99": 319.02801
+          },
+          "T_R": {
+            "n": 14313,
+            "mean": 151.95867376364143,
+            "p95": 310.0233012,
+            "p99": 329.72353999999996
+          },
+          "control": {
+            "n": 15000,
+            "mean": 10149.509333333335,
+            "p95": 15116.16,
+            "p99": 22180.16
+          },
+          "N": 15000,
+          "accepted_without_return": 110
+        },
+        "normal_ready": {
+          "T_A": {
+            "n": 4026,
+            "mean": 13.899348335817187,
+            "p95": 14.179375,
+            "p99": 14.710175
+          },
+          "T_S": {
+            "n": 4026,
+            "mean": 13.924483556880277,
+            "p95": 14.2061,
+            "p99": 14.754249999999999
+          },
+          "T_R": {
+            "n": 4026,
+            "mean": 24.412621510183804,
+            "p95": 24.694200000000002,
+            "p99": 25.244525
+          },
+          "control": {
+            "n": 4026,
+            "mean": 6388.160000000001,
+            "p95": 6388.16,
+            "p99": 6388.16
+          },
+          "N": 4026,
+          "accepted_without_return": 0
+        },
+        "normal_cold": {
+          "T_A": {
+            "n": 974,
+            "mean": 59.38675215605749,
+            "p95": 59.687014999999995,
+            "p99": 64.14403499999999
+          },
+          "T_S": {
+            "n": 974,
+            "mean": 59.41192618069815,
+            "p95": 59.719445,
+            "p99": 64.16814600000001
+          },
+          "T_R": {
+            "n": 974,
+            "mean": 69.900236036961,
+            "p95": 70.21007,
+            "p99": 74.655765
+          },
+          "control": {
+            "n": 974,
+            "mean": 6388.160000000002,
+            "p95": 6388.16,
+            "p99": 6388.16
+          },
+          "N": 974,
+          "accepted_without_return": 0
+        }
+      },
+      "AHA": {
+        "normal": {
+          "T_A": {
+            "n": 5000,
+            "mean": 28.542594219999998,
+            "p95": 57.79932,
+            "p99": 58.1155
+          },
+          "T_S": {
+            "n": 5000,
+            "mean": 30.845058180000006,
+            "p95": 60.100564999999996,
+            "p99": 60.423124
+          },
+          "T_R": {
+            "n": 5000,
+            "mean": 41.33078102,
+            "p95": 70.58630000000001,
+            "p99": 70.909025
+          },
+          "control": {
+            "n": 5000,
+            "mean": 5249.919999999998,
+            "p95": 5249.92,
+            "p99": 5249.92
+          },
+          "N": 5000,
+          "accepted_without_return": 0
+        },
+        "loss": {
+          "T_A": {
+            "n": 4765,
+            "mean": 147.3406314165792,
+            "p95": 271.14529999999996,
+            "p99": 316.134372
+          },
+          "T_S": {
+            "n": 4724,
+            "mean": 171.52873755292123,
+            "p95": 284.14908499999785,
+            "p99": 318.443805
+          },
+          "T_R": {
+            "n": 4674,
+            "mean": 206.8676494223363,
+            "p95": 296.340355,
+            "p99": 328.934546
+          },
+          "control": {
+            "n": 5000,
+            "mean": 12113.8784,
+            "p95": 35249.92,
+            "p99": 36609.92
+          },
+          "N": 5000,
+          "accepted_without_return": 91
+        },
+        "withdrawal": {
+          "T_A": {
+            "n": 4621,
+            "mean": 202.8934721659814,
+            "p95": 288.878854,
+            "p99": 304.615653
+          },
+          "T_S": {
+            "n": 4621,
+            "mean": 205.19803146050637,
+            "p95": 291.183954,
+            "p99": 306.924673
+          },
+          "T_R": {
+            "n": 4621,
+            "mean": 215.68389315710886,
+            "p95": 301.669554,
+            "p99": 317.410373
+          },
+          "control": {
+            "n": 5000,
+            "mean": 7438.3712,
+            "p95": 8985.92,
+            "p99": 8985.92
+          },
+          "N": 5000,
+          "accepted_without_return": 0
+        },
+        "all": {
+          "T_A": {
+            "n": 14386,
+            "mean": 123.89558005554011,
+            "p95": 274.99242000000004,
+            "p99": 304.75628364999994
+          },
+          "T_S": {
+            "n": 14345,
+            "mean": 133.33894391627746,
+            "p95": 279.27778,
+            "p99": 307.07589895999996
+          },
+          "T_R": {
+            "n": 14295,
+            "mean": 151.81731855746764,
+            "p95": 292.6004476,
+            "p99": 317.5762731999999
+          },
+          "control": {
+            "n": 15000,
+            "mean": 8267.389866666666,
+            "p95": 13249.92,
+            "p99": 36209.92
+          },
+          "N": 15000,
+          "accepted_without_return": 91
+        },
+        "normal_ready": {
+          "T_A": {
+            "n": 4026,
+            "mean": 21.486182066567313,
+            "p95": 21.556575,
+            "p99": 21.66175
+          },
+          "T_S": {
+            "n": 4026,
+            "mean": 23.78865951316443,
+            "p95": 23.86825,
+            "p99": 23.976025
+          },
+          "T_R": {
+            "n": 4026,
+            "mean": 34.27437856433184,
+            "p95": 34.354875,
+            "p99": 34.461925
+          },
+          "control": {
+            "n": 4026,
+            "mean": 5249.919999999999,
+            "p95": 5249.92,
+            "p99": 5249.92
+          },
+          "N": 4026,
+          "accepted_without_return": 0
+        },
+        "normal_cold": {
+          "T_A": {
+            "n": 974,
+            "mean": 57.710063757700205,
+            "p95": 58.11669,
+            "p99": 58.530471
+          },
+          "T_S": {
+            "n": 974,
+            "mean": 60.012471971252566,
+            "p95": 60.426585,
+            "p99": 60.832234
+          },
+          "T_R": {
+            "n": 974,
+            "mean": 70.49821047227924,
+            "p95": 70.912655,
+            "p99": 71.31790699999999
+          },
+          "control": {
+            "n": 974,
+            "mean": 5249.919999999999,
+            "p95": 5249.92,
+            "p99": 5249.92
+          },
+          "N": 974,
+          "accepted_without_return": 0
+        }
+      },
+      "LPHA": {
+        "normal": {
+          "T_A": {
+            "n": 5000,
+            "mean": 23.96169342,
+            "p95": 33.1807,
+            "p99": 34.047562
+          },
+          "T_S": {
+            "n": 5000,
+            "mean": 48.72046288,
+            "p95": 57.96176,
+            "p99": 58.94126000000001
+          },
+          "T_R": {
+            "n": 5000,
+            "mean": 59.20669787999999,
+            "p95": 68.44741,
+            "p99": 69.428164
+          },
+          "control": {
+            "n": 5000,
+            "mean": 5667.84,
+            "p95": 5667.84,
+            "p99": 5667.84
+          },
+          "N": 5000,
+          "accepted_without_return": 0
+        },
+        "loss": {
+          "T_A": {
+            "n": 4809,
+            "mean": 117.2265046371387,
+            "p95": 267.56419999999997,
+            "p99": 297.51743600000003
+          },
+          "T_S": {
+            "n": 4674,
+            "mean": 216.40887184424477,
+            "p95": 309.32088,
+            "p99": 322.82835199999994
+          },
+          "T_R": {
+            "n": 4674,
+            "mean": 226.89537267864785,
+            "p95": 319.81313499999993,
+            "p99": 333.31489799999997
+          },
+          "control": {
+            "n": 5000,
+            "mean": 14361.0112,
+            "p95": 32451.84,
+            "p99": 47011.84
+          },
+          "N": 5000,
+          "accepted_without_return": 135
+        },
+        "withdrawal": {
+          "T_A": {
+            "n": 4621,
+            "mean": 190.66335649837697,
+            "p95": 274.468563,
+            "p99": 281.564098
+          },
+          "T_S": {
+            "n": 4621,
+            "mean": 215.42581964488207,
+            "p95": 299.184863,
+            "p99": 306.3080268
+          },
+          "T_R": {
+            "n": 4621,
+            "mean": 225.91210369595325,
+            "p95": 309.670763,
+            "p99": 316.7939668
+          },
+          "control": {
+            "n": 5000,
+            "mean": 6197.772799999999,
+            "p95": 6851.84,
+            "p99": 6851.84
+          },
+          "N": 5000,
+          "accepted_without_return": 0
+        },
+        "all": {
+          "T_A": {
+            "n": 14430,
+            "mean": 108.42731103804576,
+            "p95": 266.05268,
+            "p99": 288.64361299999996
+          },
+          "T_S": {
+            "n": 14295,
+            "mean": 157.43827170192375,
+            "p95": 300.2874730999999,
+            "p99": 319.0064899999999
+          },
+          "T_R": {
+            "n": 14295,
+            "mean": 167.9246094773697,
+            "p95": 310.7733530999999,
+            "p99": 329.49304799999993
+          },
+          "control": {
+            "n": 15000,
+            "mean": 8742.207999999999,
+            "p95": 16771.84,
+            "p99": 37123.84
+          },
+          "N": 15000,
+          "accepted_without_return": 135
+        },
+        "normal_ready": {
+          "T_A": {
+            "n": 4026,
+            "mean": 21.78032781917536,
+            "p95": 22.89995,
+            "p99": 23.336825
+          },
+          "T_S": {
+            "n": 4026,
+            "mean": 46.539423025335324,
+            "p95": 47.773174999999995,
+            "p99": 48.215599999999995
+          },
+          "T_R": {
+            "n": 4026,
+            "mean": 57.0256542225534,
+            "p95": 58.260000000000005,
+            "p99": 58.704125
+          },
+          "control": {
+            "n": 4026,
+            "mean": 5667.839999999999,
+            "p95": 5667.84,
+            "p99": 5667.84
+          },
+          "N": 4026,
+          "accepted_without_return": 0
+        },
+        "normal_cold": {
+          "T_A": {
+            "n": 974,
+            "mean": 32.97830318275154,
+            "p95": 34.05391,
+            "p99": 34.535038
+          },
+          "T_S": {
+            "n": 974,
+            "mean": 57.73572618069815,
+            "p95": 58.9507,
+            "p99": 59.407003
+          },
+          "T_R": {
+            "n": 974,
+            "mean": 68.22197689938398,
+            "p95": 69.437965,
+            "p99": 69.893849
+          },
+          "control": {
+            "n": 974,
+            "mean": 5667.839999999998,
+            "p95": 5667.84,
+            "p99": 5667.84
+          },
+          "N": 974,
+          "accepted_without_return": 0
+        }
+      }
+    },
+    "paired_differences_proposed_minus_control": {
+      "AHA": {
+        "T_A": {
+          "n": 14386,
+          "mean": -2.2921633254553035,
+          "interval95": [
+            -2.941891429403627,
+            -1.5181118181809767
+          ]
+        },
+        "T_S": {
+          "n": 14345,
+          "mean": -11.405034032764028,
+          "interval95": [
+            -12.225689495451757,
+            -10.554256743692997
+          ]
+        },
+        "T_R": {
+          "n": 14295,
+          "mean": 0.2994798880727529,
+          "interval95": [
+            -0.24877298369530979,
+            0.8481624042861816
+          ]
+        },
+        "control": {
+          "n": 15000,
+          "mean": 1882.119466666666,
+          "interval95": [
+            1830.3598799999995,
+            1942.2613466666662
+          ]
+        }
+      },
+      "LPHA": {
+        "T_A": {
+          "n": 14423,
+          "mean": 12.86793742633294,
+          "interval95": [
+            12.443895047452429,
+            13.27293512478696
+          ]
+        },
+        "T_S": {
+          "n": 14295,
+          "mean": -35.13454966771598,
+          "interval95": [
+            -35.97511835163435,
+            -34.08504865141839
+          ]
+        },
+        "T_R": {
+          "n": 14295,
+          "mean": -15.807811031829312,
+          "interval95": [
+            -16.362091091346088,
+            -15.211941755399025
+          ]
+        },
+        "control": {
+          "n": 15000,
+          "mean": 1407.3013333333333,
+          "interval95": [
+            1348.9489466666666,
+            1471.1950266666665
+          ]
+        }
+      }
+    },
+    "commit_event_us": {
+      "n": 17761,
+      "mean": 429.8697483249818,
+      "p95": 564.8000000000053,
+      "p99": 824.5399999999905,
+      "median": 371.4000000000084
+    }
+  }
+}

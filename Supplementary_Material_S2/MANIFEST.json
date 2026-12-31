@@ -1,0 +1,64 @@
+{
+  "artifact": "Supplementary_Material_S2",
+  "version": "2.0.0",
+  "software": {
+    "component_and_independent_inputs": {
+      "Python": "3.12.14",
+      "cryptography_arithmetic_and_endpoints": "50.0.1",
+      "cryptography_gateway_refresh_and_ablation": "50.0.2"
+    },
+    "matched_benchmark": {
+      "Python": "3.12.16",
+      "cryptography": "50.0.2",
+      "EC_OpenSSL": "1.1.1q"
+    },
+    "event_analysis": {
+      "Python": "3.12.16",
+      "NumPy": "2.3.5"
+    },
+    "figures": {
+      "Python": "3.9.13",
+      "NumPy": "1.21.5",
+      "Matplotlib": "3.5.2"
+    },
+    "component_analysis": {
+      "Python": "3.12.14",
+      "NumPy": "2.3.5"
+    }
+  },
+  "version_scope": "Measurement and event dataset",
+  "article": "Proactive Key Distribution for One-Message Handover Activation in 6G Integrated Satellite–Terrestrial Networks",
+  "sha256": {
+    "00_Reading_Guide.txt": "ce2e6c6fdac9af5c96f91db80188f817058a6a9b6cc507d1e01f58b72cc7b56b",
+    "EXTENSION_SHA256SUMS.txt": "693584ab095afc5a46e7bae62f448f91f29b81ce37f3a7c3356a1c1168735123",
+    "README.md": "a0b48dd953cbd076979726a8b880300e6b6a0bc05b09c0d418a643082de0e5b5",
+    "benchmark_crt_ablation.py": "561bd5d8f03c6e514f69c0f1302a4d3c5707e6aa3fa59edf82fa9223d1b3f15c",
+    "evaluate.py": "e6dc1dccb754cb5e034fae297f20cd5d288d5d6f35597be7855c6b7ae185049d",
+    "matched/README.md": "41132119cccb94e9a05ef9f976aa25090158727e2141dc4e9f18fe3e9406b0b0",
+    "matched/analyze.py": "51efbc01c8d812aaba656ae0b86c6d8f1e9b2e20db295392c5ae560640b17472",
+    "matched/check_reference.py": "777fb0dff4975803a549d249164d9f3fd7a8361acf75a36cb4328f5876955f43",
+    "matched/data/formal/episodes.csv": "e988a9a8848e5309b713f45296c6403d2f089674410e8c81ad4bd5da8ed11d32",
+    "matched/data/formal/events.jsonl.gz": "7ebf2e6f59fa03970d51aa23bc7d4ae0228c5e670ade3d5f58d33c493d81a4a1",
+    "matched/data/formal/run.json": "dc0e6e95788651de8cfe0afc9e8f1aa2f262bec351bd6f69f616b0f65a102532",
+    "matched/data/paired_pilot/episodes.csv": "c2fe39de1ec930c4d26a8fe9ec9fcb711de295aa1c71052fe08f47b65dc5e060",
+    "matched/data/paired_pilot/events.jsonl.gz": "ecdb4110fdc7b4d7844ecc0f553b3c0af20b6bd5937ffc4d1cd4ff76803f597c",
+    "matched/data/paired_pilot/run.json": "63c48a875527b6e1b0e382ec3a629eebe1f10ce2adb32349c94c67511c8c33dc",
+    "matched/data/primitive.json": "2cf7989f15cd873703f5e40867bf007b1ad8ac6a9f92e086883ed98a7a02a02e",
+    "matched/data/summary.json": "744adeb196e24f14eaa5d7c82891fdf95a3293b9cb687cb18ad7c27a298000b7",
+    "matched/data/verified_paths/paths.json": "07622aad6753ed521341bfda61138316be8a3fd386c18978ae948e806e4d2f46",
+    "matched/figures.py": "eca79148329af0b1b7b1f3c562e5604d7df35c0cd05b00a7496cb4982ca9dd5c",
+    "matched/groups.py": "c347e96d8f2a558f58e26d1433f37e46b0ee7ceee606185c913198bbadb1b084",
+    "matched/network.py": "a68b1c0806312d1695f6095ee9e544b9f8b8815686f7c5e2cd7cc1475e1a280e",
+    "matched/primitives.py": "51b5fb8e5a844f687b3a4f20df4321c3947f3f04928a68c2dc71295ca0c40ab8",
+    "matched/public_paths.py": "2217f3d90b3f45520196a2c7089e3933a1d2efa4ca541173fd5fa24b5764408d",
+    "matched/roles.py": "da5a30cf950505b094766f1a22826916fb7c359ae92e947dee0ee61da3833c2a",
+    "matched/run.py": "d13d574e77686f88e7534d1be16c56aa0d13fddd44b46ae75bde43e1c05b1cd2",
+    "recorded_results/crt_ablation.json": "d7c952217cd8307be8d7a36f2469f2d0591ef54eae39215010720eca3e9bf80b",
+    "recorded_results/crt_ablation_summary.csv": "48ccd26d01d6568fcb8c4be24e381e6954449e8d13613b48377a30fd88574ebd",
+    "recorded_results/functional_checks.json": "6bfcfbc0e81c93bd16d474191dae72f840e902e938745084a52a40db9e69f2a6",
+    "recorded_results/gateway_prepare_refresh.json": "a0ee6d97afad734466196e7573a2fbe1a7fbe333e048809362761821abad0eb2",
+    "recorded_results/results.json": "57b37150fba873b7b408a63f81803758b1fd0a0a73be3d53e6233ccef3d6d087",
+    "refresh_gateway_prepare.py": "9eddca7f60047708aad3e12940db1a8342d4c2755c2215d42ff9970070978d73",
+    "validate_protocol.py": "568b880cc2528b8c01fc8ca03deca1363bd1c8a6b8eb6d1e5cb020ccafbf02fa"
+  }
+}

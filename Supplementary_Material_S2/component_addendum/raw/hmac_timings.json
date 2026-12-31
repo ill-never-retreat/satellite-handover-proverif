@@ -1,0 +1,156 @@
+{
+  "measured_start_utc": "2026-12-04T23:47:34.100667+00:00",
+  "measured_end_utc": "2026-12-04T23:47:35.520900+00:00",
+  "platform": {
+    "cpu": "12th Gen Intel(R) Core(TM) i9-12900H",
+    "logical_cpu": 0,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16",
+    "openssl_hashlib": "OpenSSL 3.5.9 29 Sep 2026"
+  },
+  "implementation": "hmac.digest(key, message, 'sha256') on preassembled operands",
+  "profile": {
+    "key_bytes": 32,
+    "message_bytes": {
+      "extract": 16,
+      "session_expand": 64,
+      "traffic_expand": 14,
+      "packet": 363
+    },
+    "fixture_count": 32,
+    "extract": "alternating session-master and traffic-key extraction",
+    "traffic_expand": "alternating encryption-key and MAC-key expansion",
+    "packet": "same HMAC digest on generation and acceptance; comparison and slicing excluded"
+  },
+  "method": "Equal weight for each distinct key/message length pair. Nine shuffled batches per shape, median of batch means; arithmetic mean of the four medians. The callback and operand selection are included.",
+  "source_sha256": {
+    "measure_hmac.py": "af4ff0db483112ff78bd8cf2a1207e2adca1bbf6cf4884c5261efa6cee2316cf",
+    "benchmark.py": "d280b8bfce2b1e34f21fa38c4a59866ccf6d2d66aa0b23e2ef0ca61b3692a8d4",
+    "proposed_costs.py": "041cf1939481138405e39df41b331c4785a013f0bceb9eac2c3bd2d3bec0e517"
+  },
+  "checks": {
+    "session_hmac_calls": 2,
+    "traffic_hmac_calls": 3,
+    "verify_hmac_calls": 1,
+    "digest_and_truncation_verified_fixtures": 32
+  },
+  "units": {
+    "extract": {
+      "batch_us": [
+        2.9639867205542725,
+        3.075728926096998,
+        3.032411951501155,
+        3.0174653579676676,
+        2.897899826789838,
+        2.9606163394919167,
+        3.0443995381062354,
+        3.0676241339491916,
+        2.6740184757505774
+      ],
+      "loops": 13856,
+      "median_us": 3.0174653579676676
+    },
+    "session_expand": {
+      "batch_us": [
+        4.123388053797468,
+        3.14170292721519,
+        5.30334256329114,
+        3.0367583069620254,
+        3.508227848101266,
+        3.156131329113924,
+        3.1065862341772155,
+        2.645282832278481,
+        3.2465387658227844
+      ],
+      "loops": 10112,
+      "median_us": 3.156131329113924
+    },
+    "traffic_expand": {
+      "batch_us": [
+        3.545169213973799,
+        3.4095251091703056,
+        2.8618790938864627,
+        2.800115993449782,
+        2.9649358624454147,
+        3.563236899563319,
+        3.1180267467248908,
+        2.741423307860262,
+        2.8534525109170303
+      ],
+      "loops": 14656,
+      "median_us": 2.9649358624454147
+    },
+    "packet": {
+      "batch_us": [
+        5.422267156862745,
+        3.5402450980392155,
+        3.278002450980392,
+        3.3324142156862746,
+        3.723063725490196,
+        3.4033333333333333,
+        3.217267156862745,
+        3.75218137254902,
+        3.6726960784313722
+      ],
+      "loops": 8160,
+      "median_us": 3.5402450980392155
+    }
+  },
+  "batch_order": [
+    [
+      "packet",
+      "session_expand",
+      "traffic_expand",
+      "extract"
+    ],
+    [
+      "traffic_expand",
+      "session_expand",
+      "packet",
+      "extract"
+    ],
+    [
+      "session_expand",
+      "extract",
+      "traffic_expand",
+      "packet"
+    ],
+    [
+      "session_expand",
+      "packet",
+      "traffic_expand",
+      "extract"
+    ],
+    [
+      "session_expand",
+      "packet",
+      "extract",
+      "traffic_expand"
+    ],
+    [
+      "extract",
+      "traffic_expand",
+      "session_expand",
+      "packet"
+    ],
+    [
+      "traffic_expand",
+      "extract",
+      "session_expand",
+      "packet"
+    ],
+    [
+      "session_expand",
+      "packet",
+      "extract",
+      "traffic_expand"
+    ],
+    [
+      "extract",
+      "traffic_expand",
+      "packet",
+      "session_expand"
+    ]
+  ],
+  "equal_weight_us": 3.1696944118915553
+}

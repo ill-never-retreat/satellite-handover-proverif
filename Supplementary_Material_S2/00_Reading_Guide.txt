@@ -1,0 +1,31 @@
+Supplementary Material S2
+Measurements, event records and state checks
+Proactive Key Distribution for One-Message Handover Activation in 6G Integrated
+Satellite–Terrestrial Networks
+
+To generate Figures 3–5, install NumPy and Matplotlib and run the following
+command from this directory.
+python -B matched/figures.py figures
+
+For Table 4, see operations in component_addendum/component_results.json.
+Figure 3 combines these control counts with the AHA-BV vector fields and the proposed
+scheme’s preparation and activation costs in
+recorded_results/crt_ablation_summary.csv.
+
+Table 5 and Figure 4 use the same CSV. The label encrypted_bundle denotes
+per-candidate encryption.
+
+For Table 6, use component_addendum/pool_results.csv. Multiply no_reply_exact by
+100 for percent and divide bits_exact by 1,000 for kbit.
+
+Figure 5 uses matched in component_addendum/component_results.json. T_A marks
+first target acceptance and T_R the first return verified by the router. The
+event records are in matched/data/formal/.
+
+For both cache capacities, see state/state_results.json. The field
+shortest_examples.commit_full shows a rejection caused by a full cache.
+README.md gives reproduction instructions.
+
+If the files were downloaded separately, remove the S2_ prefix and replace each
+double underscore (__) with a directory separator. Keep single underscores and
+leave both events.jsonl.gz files compressed in their respective directories.

@@ -1,0 +1,70 @@
+{
+ "per_cohort": 30,
+ "seed": 202612011,
+ "protocols": [
+  "CRT",
+  "AHA",
+  "LPHA",
+  "AHA-cache",
+  "AHA-on-demand"
+ ],
+ "horizon_ms": 1000,
+ "timeout_ms": 50,
+ "one_way_ms": 10,
+ "bitrate": 1000000,
+ "service_request_B": 256,
+ "service_response_B": 32,
+ "setup_windows": [
+  [
+   "normal",
+   0,
+   30,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   0,
+   30,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   0,
+   30,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ]
+ ]
+}

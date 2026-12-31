@@ -1,14 +1,30 @@
 {
   "cff-version": "1.2.0",
-  "message": "If you use these materials, please cite the software package and the associated manuscript.",
-  "title": "Reproducibility Materials for Proactive Key Distribution for 0-RTT Handover Authentication in 6G Integrated Satellite-Terrestrial Networks",
+  "message": "Please cite these materials and the accompanying article when using the models, data or scripts.",
+  "title": "Proactive Key Distribution for One-Message Handover Activation in 6G Integrated Satellite–Terrestrial Networks (reproducibility materials)",
   "type": "software",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "repository-code": "https://github.com/ill-never-retreat/satellite-handover-proverif",
   "authors": [
-    {"family-names": "Wang", "given-names": "Rui"},
-    {"family-names": "Xiong", "given-names": "Ling"},
-    {"family-names": "Liu", "given-names": "Jianwei"}
+    {
+      "family-names": "Wang",
+      "given-names": "Rui"
+    },
+    {
+      "family-names": "Xiong",
+      "given-names": "Ling"
+    },
+    {
+      "family-names": "Liu",
+      "given-names": "Jianwei"
+    }
   ],
-  "keywords": ["ProVerif", "satellite handover", "authentication", "Chinese Remainder Theorem", "reproducibility"]
+  "keywords": [
+    "satellite handover",
+    "proactive key distribution",
+    "one-message activation",
+    "ProVerif",
+    "Chinese remainder theorem",
+    "reproducibility"
+  ]
 }

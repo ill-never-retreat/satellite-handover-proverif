@@ -1,0 +1,2569 @@
+{
+ "per_cohort": 5000,
+ "seed": 202612012,
+ "protocols": [
+  "CRT",
+  "AHA",
+  "LPHA",
+  "AHA-cache",
+  "AHA-on-demand"
+ ],
+ "horizon_ms": 1000,
+ "timeout_ms": 50,
+ "one_way_ms": 10,
+ "bitrate": 1000000,
+ "service_request_B": 256,
+ "service_response_B": 32,
+ "setup_windows": [
+  [
+   "normal",
+   0,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   1900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   2900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   3900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "normal",
+   4900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   0,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   1900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   2900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   3900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "loss",
+   4900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   0,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   1900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   2900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   3900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4000,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4100,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4200,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4300,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4400,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4500,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4600,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4700,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4800,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ],
+  [
+   "withdrawal",
+   4900,
+   100,
+   {
+    "CRT": {
+     "roots_and_moduli": 352
+    },
+    "AHA": {
+     "registration": 1224
+    },
+    "LPHA": {
+     "registration": 1316,
+     "key_update": 1932
+    }
+   }
+  ]
+ ]
+}

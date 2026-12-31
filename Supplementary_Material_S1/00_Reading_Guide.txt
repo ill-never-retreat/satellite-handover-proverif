@@ -1,0 +1,16 @@
+Supplementary Material S1
+ProVerif models and recorded outputs
+Proactive Key Distribution for One-Message Handover Activation in 6G Integrated
+Satellite–Terrestrial Networks
+
+Start with recorded_results/results.json for the query results of all eight
+models. Each model in models/ has a log in recorded_results/. For example,
+CRT_baseline.pv pairs with CRT_baseline.result.txt.
+
+README.md explains which claims each model covers and how to run ProVerif 2.05.
+The finite-state checks for target registration are in the state/ directory of
+S2.
+
+If the files were downloaded separately, remove the S1_ prefix and replace each
+double underscore (__) with a directory separator. Keep single underscores.
+MANIFEST.json lists file paths and SHA-256 digests.

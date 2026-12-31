@@ -1,0 +1,1748 @@
+{
+  "mode": "paired_timing",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cryptography": "50.0.2",
+    "openssl": "OpenSSL 4.0.3 29 Sep 2026",
+    "clock": "perf_counter_ns",
+    "started_at_utc": "2026-11-18T12:13:34.272612+00:00"
+  },
+  "parameters": {
+    "sizes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      16
+    ],
+    "crt_recovery_tag_bits": 128,
+    "crt_modulus_bits": 160,
+    "encrypted_credential_bytes": 48,
+    "encrypted_credential_encoding": "12-byte nonce, AES-128-GCM of 16-byte master and 4-byte expiry, 16-byte tag",
+    "payload_bytes": 256,
+    "maximum_lifetime_seconds": 60,
+    "clock_tolerance_seconds": 1,
+    "batches": 9,
+    "gateway_loops": 100,
+    "endpoint_loops": 1000
+  },
+  "scope": {
+    "gateway": "fresh credential issuance and protected downlink construction",
+    "router": "selected credential lookup and authenticated activation construction",
+    "target": "packet parsing, master recovery, expiry gate, MAC and payload decryption",
+    "excluded": "key and modulus provisioning, network and scheduling, replay-store persistence, return traffic, fallback and flight hardware",
+    "validation": "target-local replay and capacity rules in a sequential fixture"
+  },
+  "rows": [
+    {
+      "m": 2,
+      "validation": {
+        "crt": {
+          "targets_checked": 2,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 2,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 320,
+          "activation_material_bits": 320,
+          "gateway_to_serving_bits": 2008,
+          "serving_to_router_bits": 1360,
+          "preparation_control_bits": 4480,
+          "activation_control_bits": 712,
+          "router_cache_encoded_bytes": 102,
+          "amortized_control_bits_one_success": 5192,
+          "amortized_control_bits_all_candidates": 2952.0
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 768,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 2456,
+          "serving_to_router_bits": 1808,
+          "preparation_control_bits": 5376,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 158,
+          "amortized_control_bits_one_success": 6152,
+          "amortized_control_bits_all_candidates": 3464.0
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 64.212,
+            "min_us": 63.472,
+            "max_us": 66.168,
+            "batch_means_us": [
+              63.675,
+              64.212,
+              65.39,
+              66.013,
+              65.22,
+              63.602,
+              66.168,
+              63.472,
+              63.701
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 37.595,
+            "min_us": 36.609,
+            "max_us": 50.546,
+            "batch_means_us": [
+              37.595,
+              41.383,
+              50.546,
+              40.05,
+              36.71,
+              37.343,
+              38.44,
+              36.609,
+              37.526
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -26.174999999999997,
+            "min_us": -28.509999999999998,
+            "max_us": -14.844000000000001,
+            "batch_means_us": [
+              -26.08,
+              -22.829,
+              -14.844000000000001,
+              -25.963000000000008,
+              -28.509999999999998,
+              -26.258999999999993,
+              -27.72800000000001,
+              -26.863,
+              -26.174999999999997
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 16.608,
+            "min_us": 16.3373,
+            "max_us": 18.240099999999998,
+            "batch_means_us": [
+              16.6844,
+              16.777900000000002,
+              18.240099999999998,
+              16.5303,
+              16.608,
+              16.3373,
+              16.8863,
+              16.4303,
+              16.519299999999998
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.7715,
+            "min_us": 16.4647,
+            "max_us": 18.5274,
+            "batch_means_us": [
+              16.802599999999998,
+              16.7715,
+              18.5274,
+              16.6471,
+              17.5858,
+              16.6606,
+              16.4647,
+              16.919400000000003,
+              16.7261
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": 0.2068000000000012,
+            "min_us": -0.421599999999998,
+            "max_us": 0.9777999999999984,
+            "batch_means_us": [
+              0.11819999999999808,
+              -0.006400000000002848,
+              0.2873000000000019,
+              0.1167999999999978,
+              0.9777999999999984,
+              0.3232999999999997,
+              -0.421599999999998,
+              0.4891000000000041,
+              0.2068000000000012
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 23.741,
+            "min_us": 23.642,
+            "max_us": 25.0548,
+            "batch_means_us": [
+              25.0548,
+              24.076400000000003,
+              23.9054,
+              23.642,
+              23.702099999999998,
+              23.741,
+              23.6651,
+              24.2461,
+              23.652099999999997
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 18.8376,
+            "min_us": 18.5185,
+            "max_us": 21.0231,
+            "batch_means_us": [
+              18.8376,
+              19.1545,
+              19.8368,
+              18.718,
+              18.5185,
+              18.9662,
+              21.0231,
+              18.823400000000003,
+              18.5758
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -4.9239999999999995,
+            "min_us": -6.217200000000002,
+            "max_us": -2.6419999999999995,
+            "batch_means_us": [
+              -6.217200000000002,
+              -4.921900000000004,
+              -4.0686,
+              -4.9239999999999995,
+              -5.183599999999998,
+              -4.774799999999999,
+              -2.6419999999999995,
+              -5.422699999999995,
+              -5.076299999999996
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 3,
+      "validation": {
+        "crt": {
+          "targets_checked": 3,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 3,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 480,
+          "activation_material_bits": 480,
+          "gateway_to_serving_bits": 2400,
+          "serving_to_router_bits": 1752,
+          "preparation_control_bits": 5264,
+          "activation_control_bits": 872,
+          "router_cache_encoded_bytes": 151,
+          "amortized_control_bits_one_success": 6136,
+          "amortized_control_bits_all_candidates": 2626.666666666667
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 1152,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 3072,
+          "serving_to_router_bits": 2424,
+          "preparation_control_bits": 6608,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 235,
+          "amortized_control_bits_one_success": 7384,
+          "amortized_control_bits_all_candidates": 2978.6666666666665
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 78.475,
+            "min_us": 77.735,
+            "max_us": 82.162,
+            "batch_means_us": [
+              78.475,
+              82.162,
+              77.775,
+              77.861,
+              79.187,
+              79.759,
+              79.027,
+              78.242,
+              77.735
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 39.362,
+            "min_us": 38.141,
+            "max_us": 42.976,
+            "batch_means_us": [
+              38.284,
+              39.362,
+              38.213,
+              42.155,
+              39.379,
+              39.358,
+              38.141,
+              42.976,
+              40.883
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -39.808,
+            "min_us": -42.800000000000004,
+            "max_us": -35.266000000000005,
+            "batch_means_us": [
+              -40.190999999999995,
+              -42.800000000000004,
+              -39.562000000000005,
+              -35.706,
+              -39.808,
+              -40.401,
+              -40.886,
+              -35.266000000000005,
+              -36.852
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 17.004900000000003,
+            "min_us": 16.4857,
+            "max_us": 17.8667,
+            "batch_means_us": [
+              16.9872,
+              17.004900000000003,
+              16.4857,
+              16.8327,
+              17.592599999999997,
+              17.6519,
+              17.8667,
+              17.109,
+              16.9357
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.890400000000003,
+            "min_us": 16.2745,
+            "max_us": 18.694200000000002,
+            "batch_means_us": [
+              16.621299999999998,
+              16.6582,
+              18.357,
+              18.694200000000002,
+              16.6315,
+              17.1414,
+              16.890400000000003,
+              18.036900000000003,
+              16.2745
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.36590000000000344,
+            "min_us": -0.9762999999999984,
+            "max_us": 1.871299999999998,
+            "batch_means_us": [
+              -0.36590000000000344,
+              -0.346700000000002,
+              1.871299999999998,
+              1.861500000000003,
+              -0.9610999999999983,
+              -0.5105000000000004,
+              -0.9762999999999984,
+              0.9279000000000011,
+              -0.6612000000000009
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 24.0628,
+            "min_us": 23.6002,
+            "max_us": 25.0655,
+            "batch_means_us": [
+              24.412,
+              24.005599999999998,
+              24.3462,
+              25.0655,
+              23.890900000000002,
+              24.0628,
+              23.6002,
+              23.8487,
+              24.064
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 18.9362,
+            "min_us": 18.6217,
+            "max_us": 22.257099999999998,
+            "batch_means_us": [
+              18.9585,
+              18.9144,
+              18.6217,
+              20.2366,
+              18.9362,
+              18.8898,
+              18.725,
+              19.1915,
+              22.257099999999998
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -4.9547000000000025,
+            "min_us": -5.724499999999999,
+            "max_us": -1.8069000000000024,
+            "batch_means_us": [
+              -5.453499999999998,
+              -5.091199999999997,
+              -5.724499999999999,
+              -4.828900000000001,
+              -4.9547000000000025,
+              -5.172999999999998,
+              -4.8751999999999995,
+              -4.6572,
+              -1.8069000000000024
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 4,
+      "validation": {
+        "crt": {
+          "targets_checked": 4,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 4,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 640,
+          "activation_material_bits": 640,
+          "gateway_to_serving_bits": 2792,
+          "serving_to_router_bits": 2144,
+          "preparation_control_bits": 6048,
+          "activation_control_bits": 1032,
+          "router_cache_encoded_bytes": 200,
+          "amortized_control_bits_one_success": 7080,
+          "amortized_control_bits_all_candidates": 2544.0
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 1536,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 3688,
+          "serving_to_router_bits": 3040,
+          "preparation_control_bits": 7840,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 312,
+          "amortized_control_bits_one_success": 8616,
+          "amortized_control_bits_all_candidates": 2736.0
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 93.887,
+            "min_us": 93.069,
+            "max_us": 95.57,
+            "batch_means_us": [
+              95.57,
+              94.806,
+              93.069,
+              94.973,
+              93.887,
+              93.634,
+              93.254,
+              93.375,
+              94.545
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 41.617,
+            "min_us": 40.113,
+            "max_us": 47.914,
+            "batch_means_us": [
+              42.564,
+              47.914,
+              41.591,
+              40.91,
+              41.687,
+              41.617,
+              41.806,
+              40.113,
+              41.515
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -52.2,
+            "min_us": -54.063,
+            "max_us": -46.891999999999996,
+            "batch_means_us": [
+              -53.00599999999999,
+              -46.891999999999996,
+              -51.478,
+              -54.063,
+              -52.2,
+              -52.017,
+              -51.44800000000001,
+              -53.262,
+              -53.03
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 17.233900000000002,
+            "min_us": 16.3617,
+            "max_us": 20.0683,
+            "batch_means_us": [
+              16.4405,
+              17.6621,
+              16.543,
+              16.5488,
+              19.3199,
+              20.0683,
+              18.7538,
+              17.233900000000002,
+              16.3617
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.7167,
+            "min_us": 16.1679,
+            "max_us": 20.289,
+            "batch_means_us": [
+              16.335,
+              16.7167,
+              16.3517,
+              16.767,
+              18.2367,
+              20.289,
+              19.1452,
+              16.3331,
+              16.1679
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.19129999999999825,
+            "min_us": -1.0832000000000015,
+            "max_us": 0.39140000000000086,
+            "batch_means_us": [
+              -0.10549999999999926,
+              -0.9453999999999994,
+              -0.19129999999999825,
+              0.2181999999999995,
+              -1.0832000000000015,
+              0.22070000000000078,
+              0.39140000000000086,
+              -0.9008000000000003,
+              -0.19379999999999953
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 24.5177,
+            "min_us": 23.9414,
+            "max_us": 26.4642,
+            "batch_means_us": [
+              23.9686,
+              26.4642,
+              26.0656,
+              24.7395,
+              24.5177,
+              24.4522,
+              24.6735,
+              23.9414,
+              24.1408
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 20.289,
+            "min_us": 18.939,
+            "max_us": 21.992099999999997,
+            "batch_means_us": [
+              20.289,
+              21.992099999999997,
+              20.492,
+              19.8135,
+              19.3233,
+              19.2461,
+              20.6842,
+              21.750799999999998,
+              18.939
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -4.925999999999998,
+            "min_us": -5.573599999999999,
+            "max_us": -2.1906000000000034,
+            "batch_means_us": [
+              -3.679599999999997,
+              -4.472100000000005,
+              -5.573599999999999,
+              -4.925999999999998,
+              -5.194400000000002,
+              -5.206100000000003,
+              -3.9893,
+              -2.1906000000000034,
+              -5.201799999999999
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 5,
+      "validation": {
+        "crt": {
+          "targets_checked": 5,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 5,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 800,
+          "activation_material_bits": 800,
+          "gateway_to_serving_bits": 3184,
+          "serving_to_router_bits": 2536,
+          "preparation_control_bits": 6832,
+          "activation_control_bits": 1192,
+          "router_cache_encoded_bytes": 249,
+          "amortized_control_bits_one_success": 8024,
+          "amortized_control_bits_all_candidates": 2558.4
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 1920,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 4304,
+          "serving_to_router_bits": 3656,
+          "preparation_control_bits": 9072,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 389,
+          "amortized_control_bits_one_success": 9848,
+          "amortized_control_bits_all_candidates": 2590.4
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 110.755,
+            "min_us": 109.281,
+            "max_us": 114.958,
+            "batch_means_us": [
+              110.755,
+              111.162,
+              109.281,
+              110.358,
+              110.774,
+              111.966,
+              114.958,
+              110.157,
+              110.106
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 43.216,
+            "min_us": 42.564,
+            "max_us": 45.064,
+            "batch_means_us": [
+              44.381,
+              43.317,
+              42.698,
+              43.679,
+              42.564,
+              43.216,
+              45.064,
+              42.773,
+              42.87
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -67.38399999999999,
+            "min_us": -69.894,
+            "max_us": -66.374,
+            "batch_means_us": [
+              -66.374,
+              -67.845,
+              -66.583,
+              -66.679,
+              -68.21000000000001,
+              -68.75,
+              -69.894,
+              -67.38399999999999,
+              -67.23599999999999
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 16.7513,
+            "min_us": 16.5627,
+            "max_us": 17.0317,
+            "batch_means_us": [
+              16.7127,
+              16.5627,
+              16.8443,
+              16.8819,
+              16.7513,
+              17.0317,
+              16.6995,
+              16.8977,
+              16.605
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.5308,
+            "min_us": 16.3606,
+            "max_us": 17.137400000000003,
+            "batch_means_us": [
+              16.984299999999998,
+              17.137400000000003,
+              16.502299999999998,
+              16.5392,
+              16.5308,
+              16.3606,
+              16.4829,
+              16.4222,
+              16.657400000000003
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.22050000000000125,
+            "min_us": -0.6710999999999991,
+            "max_us": 0.5747000000000035,
+            "batch_means_us": [
+              0.27159999999999584,
+              0.5747000000000035,
+              -0.3420000000000023,
+              -0.34270000000000067,
+              -0.22050000000000125,
+              -0.6710999999999991,
+              -0.21659999999999968,
+              -0.47550000000000026,
+              0.05240000000000222
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 24.4318,
+            "min_us": 23.8846,
+            "max_us": 26.7851,
+            "batch_means_us": [
+              24.1177,
+              24.4318,
+              25.0333,
+              23.8846,
+              24.2329,
+              24.019099999999998,
+              25.1921,
+              25.441,
+              26.7851
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 18.9725,
+            "min_us": 18.6219,
+            "max_us": 21.7265,
+            "batch_means_us": [
+              18.6219,
+              19.0107,
+              19.206400000000002,
+              18.717599999999997,
+              18.7306,
+              18.9725,
+              18.866,
+              19.8142,
+              21.7265
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -5.495799999999999,
+            "min_us": -6.3261,
+            "max_us": -5.046599999999998,
+            "batch_means_us": [
+              -5.495799999999999,
+              -5.421099999999999,
+              -5.826899999999998,
+              -5.167000000000002,
+              -5.502300000000002,
+              -5.046599999999998,
+              -6.3261,
+              -5.626799999999999,
+              -5.058599999999998
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 6,
+      "validation": {
+        "crt": {
+          "targets_checked": 6,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 6,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 960,
+          "activation_material_bits": 960,
+          "gateway_to_serving_bits": 3576,
+          "serving_to_router_bits": 2928,
+          "preparation_control_bits": 7616,
+          "activation_control_bits": 1352,
+          "router_cache_encoded_bytes": 298,
+          "amortized_control_bits_one_success": 8968,
+          "amortized_control_bits_all_candidates": 2621.333333333333
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 2304,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 4920,
+          "serving_to_router_bits": 4272,
+          "preparation_control_bits": 10304,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 466,
+          "amortized_control_bits_one_success": 11080,
+          "amortized_control_bits_all_candidates": 2493.333333333333
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 129.213,
+            "min_us": 126.462,
+            "max_us": 131.67,
+            "batch_means_us": [
+              131.67,
+              129.213,
+              128.183,
+              129.626,
+              127.691,
+              129.642,
+              130.412,
+              127.027,
+              126.462
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 45.534,
+            "min_us": 43.927,
+            "max_us": 50.394,
+            "batch_means_us": [
+              45.695,
+              43.927,
+              46.262,
+              44.853,
+              45.015,
+              44.2,
+              49.815,
+              50.394,
+              45.534
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -82.676,
+            "min_us": -85.975,
+            "max_us": -76.63300000000001,
+            "batch_means_us": [
+              -85.975,
+              -85.286,
+              -81.92099999999999,
+              -84.773,
+              -82.676,
+              -85.442,
+              -80.59700000000001,
+              -76.63300000000001,
+              -80.928
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 16.5715,
+            "min_us": 16.4176,
+            "max_us": 17.0164,
+            "batch_means_us": [
+              16.657700000000002,
+              16.5702,
+              16.4176,
+              17.0164,
+              16.5715,
+              16.734900000000003,
+              16.5213,
+              16.6102,
+              16.557599999999997
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.5024,
+            "min_us": 16.3487,
+            "max_us": 16.666400000000003,
+            "batch_means_us": [
+              16.3487,
+              16.5024,
+              16.6292,
+              16.666400000000003,
+              16.4935,
+              16.5811,
+              16.3621,
+              16.5349,
+              16.4391
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.11849999999999739,
+            "min_us": -0.34999999999999787,
+            "max_us": 0.21160000000000068,
+            "batch_means_us": [
+              -0.30900000000000105,
+              -0.0677999999999983,
+              0.21160000000000068,
+              -0.34999999999999787,
+              -0.0779999999999994,
+              -0.15380000000000393,
+              -0.15919999999999845,
+              -0.07529999999999859,
+              -0.11849999999999739
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 24.204900000000002,
+            "min_us": 24.0691,
+            "max_us": 27.2423,
+            "batch_means_us": [
+              27.2423,
+              24.0948,
+              24.1601,
+              24.289099999999998,
+              24.0691,
+              24.204900000000002,
+              24.533900000000003,
+              24.1583,
+              24.293200000000002
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 18.990599999999997,
+            "min_us": 18.6666,
+            "max_us": 20.6706,
+            "batch_means_us": [
+              20.6706,
+              19.6799,
+              19.100099999999998,
+              19.409299999999998,
+              18.990599999999997,
+              18.781299999999998,
+              18.7198,
+              18.6666,
+              18.9361
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -5.357100000000003,
+            "min_us": -6.5717,
+            "max_us": -4.414899999999999,
+            "batch_means_us": [
+              -6.5717,
+              -4.414899999999999,
+              -5.060000000000002,
+              -4.8797999999999995,
+              -5.078500000000002,
+              -5.423600000000004,
+              -5.814100000000003,
+              -5.491700000000002,
+              -5.357100000000003
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 8,
+      "validation": {
+        "crt": {
+          "targets_checked": 8,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 8,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 1280,
+          "activation_material_bits": 1280,
+          "gateway_to_serving_bits": 4360,
+          "serving_to_router_bits": 3712,
+          "preparation_control_bits": 9184,
+          "activation_control_bits": 1672,
+          "router_cache_encoded_bytes": 396,
+          "amortized_control_bits_one_success": 10856,
+          "amortized_control_bits_all_candidates": 2820.0
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 3072,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 6152,
+          "serving_to_router_bits": 5504,
+          "preparation_control_bits": 12768,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 620,
+          "amortized_control_bits_one_success": 13544,
+          "amortized_control_bits_all_candidates": 2372.0
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 164.369,
+            "min_us": 162.162,
+            "max_us": 180.474,
+            "batch_means_us": [
+              163.732,
+              164.807,
+              162.974,
+              162.655,
+              162.162,
+              164.369,
+              180.474,
+              173.331,
+              170.403
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 50.637,
+            "min_us": 48.451,
+            "max_us": 54.746,
+            "batch_means_us": [
+              50.637,
+              48.451,
+              49.352,
+              50.235,
+              49.089,
+              52.653,
+              52.204,
+              54.746,
+              51.039
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -113.62199999999999,
+            "min_us": -128.26999999999998,
+            "max_us": -111.71600000000001,
+            "batch_means_us": [
+              -113.095,
+              -116.356,
+              -113.62199999999999,
+              -112.42,
+              -113.07300000000001,
+              -111.71600000000001,
+              -128.26999999999998,
+              -118.58499999999998,
+              -119.36399999999999
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 16.9219,
+            "min_us": 16.748900000000003,
+            "max_us": 20.554299999999998,
+            "batch_means_us": [
+              20.554299999999998,
+              16.748900000000003,
+              16.870099999999997,
+              18.034299999999998,
+              18.0601,
+              16.764400000000002,
+              16.756700000000002,
+              16.970299999999998,
+              16.9219
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.6772,
+            "min_us": 16.620099999999997,
+            "max_us": 17.0969,
+            "batch_means_us": [
+              17.0969,
+              16.6371,
+              16.620099999999997,
+              17.005599999999998,
+              16.6772,
+              16.7073,
+              16.6259,
+              16.6692,
+              16.7754
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.25,
+            "min_us": -3.4573999999999963,
+            "max_us": -0.05710000000000193,
+            "batch_means_us": [
+              -3.4573999999999963,
+              -0.11180000000000234,
+              -0.25,
+              -1.0287000000000006,
+              -1.3828999999999994,
+              -0.05710000000000193,
+              -0.1308000000000007,
+              -0.30109999999999815,
+              -0.14649999999999963
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 24.527099999999997,
+            "min_us": 24.2129,
+            "max_us": 24.6654,
+            "batch_means_us": [
+              24.417099999999998,
+              24.5966,
+              24.250799999999998,
+              24.389400000000002,
+              24.527099999999997,
+              24.2129,
+              24.546200000000002,
+              24.6654,
+              24.6041
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 18.8038,
+            "min_us": 18.5277,
+            "max_us": 19.0136,
+            "batch_means_us": [
+              18.5277,
+              18.663,
+              18.8096,
+              18.8607,
+              18.5973,
+              18.9862,
+              19.0136,
+              18.8038,
+              18.7271
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -5.861600000000003,
+            "min_us": -5.933599999999998,
+            "max_us": -5.226700000000001,
+            "batch_means_us": [
+              -5.889399999999998,
+              -5.933599999999998,
+              -5.4411999999999985,
+              -5.528700000000001,
+              -5.929799999999997,
+              -5.226700000000001,
+              -5.532600000000002,
+              -5.861600000000003,
+              -5.876999999999999
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 10,
+      "validation": {
+        "crt": {
+          "targets_checked": 10,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 10,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 1600,
+          "activation_material_bits": 1600,
+          "gateway_to_serving_bits": 5144,
+          "serving_to_router_bits": 4496,
+          "preparation_control_bits": 10752,
+          "activation_control_bits": 1992,
+          "router_cache_encoded_bytes": 494,
+          "amortized_control_bits_one_success": 12744,
+          "amortized_control_bits_all_candidates": 3067.2
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 3840,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 7384,
+          "serving_to_router_bits": 6736,
+          "preparation_control_bits": 15232,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 774,
+          "amortized_control_bits_one_success": 16008,
+          "amortized_control_bits_all_candidates": 2299.2
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 200.387,
+            "min_us": 198.704,
+            "max_us": 206.959,
+            "batch_means_us": [
+              200.866,
+              200.046,
+              202.08,
+              200.752,
+              200.299,
+              198.704,
+              206.959,
+              200.387,
+              198.812
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 55.28,
+            "min_us": 53.866,
+            "max_us": 57.644,
+            "batch_means_us": [
+              55.28,
+              54.442,
+              55.99,
+              53.866,
+              55.439,
+              54.015,
+              57.644,
+              56.811,
+              54.337
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -145.586,
+            "min_us": -149.315,
+            "max_us": -143.576,
+            "batch_means_us": [
+              -145.586,
+              -145.60399999999998,
+              -146.09,
+              -146.88600000000002,
+              -144.86,
+              -144.68900000000002,
+              -149.315,
+              -143.576,
+              -144.47500000000002
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 17.154400000000003,
+            "min_us": 16.9667,
+            "max_us": 18.6418,
+            "batch_means_us": [
+              17.140400000000003,
+              17.006,
+              17.1175,
+              17.2952,
+              18.6418,
+              17.6384,
+              16.9667,
+              17.154400000000003,
+              17.249599999999997
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.6635,
+            "min_us": 16.509700000000002,
+            "max_us": 18.159200000000002,
+            "batch_means_us": [
+              16.6635,
+              16.7059,
+              16.955099999999998,
+              17.410400000000003,
+              18.159200000000002,
+              16.509700000000002,
+              16.5517,
+              16.6139,
+              16.5894
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.4769000000000041,
+            "min_us": -1.1286999999999985,
+            "max_us": 0.11520000000000152,
+            "batch_means_us": [
+              -0.4769000000000041,
+              -0.3001000000000005,
+              -0.16240000000000165,
+              0.11520000000000152,
+              -0.4825999999999979,
+              -1.1286999999999985,
+              -0.41499999999999915,
+              -0.5405000000000015,
+              -0.6601999999999961
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 24.994,
+            "min_us": 24.5802,
+            "max_us": 26.8968,
+            "batch_means_us": [
+              26.1058,
+              26.8968,
+              26.4279,
+              24.5802,
+              24.6043,
+              24.994,
+              24.950400000000002,
+              24.845200000000002,
+              25.380599999999998
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 19.2372,
+            "min_us": 18.9191,
+            "max_us": 21.2407,
+            "batch_means_us": [
+              21.2407,
+              20.8108,
+              18.9191,
+              20.4558,
+              19.1949,
+              18.942700000000002,
+              18.9812,
+              19.2372,
+              19.2752
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -5.969200000000001,
+            "min_us": -7.508800000000001,
+            "max_us": -4.124400000000001,
+            "batch_means_us": [
+              -4.865099999999998,
+              -6.0859999999999985,
+              -7.508800000000001,
+              -4.124400000000001,
+              -5.409399999999998,
+              -6.051299999999998,
+              -5.969200000000001,
+              -5.6080000000000005,
+              -6.105399999999996
+            ]
+          }
+        }
+      }
+    },
+    {
+      "m": 16,
+      "validation": {
+        "crt": {
+          "targets_checked": 16,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        },
+        "encrypted_bundle": {
+          "targets_checked": 16,
+          "checks_passed": [
+            "matched master, payload and decoded expiry",
+            "wrong target and retagged wrong router rejected",
+            "altered material, activation ciphertext and MAC, and downlink rejected",
+            "both temporal boundaries accepted and out-of-window credentials rejected",
+            "router rejects expired credentials and consumes each selected entry once",
+            "invalid activation cannot claim replay state",
+            "new ciphertext for an already accepted credential rejected through expiry tolerance",
+            "new credential rejected when the live replay record occupies capacity"
+          ]
+        }
+      },
+      "wire_cost": {
+        "crt": {
+          "preparation_material_bits": 2560,
+          "activation_material_bits": 2560,
+          "gateway_to_serving_bits": 7496,
+          "serving_to_router_bits": 6848,
+          "preparation_control_bits": 15456,
+          "activation_control_bits": 2952,
+          "router_cache_encoded_bytes": 788,
+          "amortized_control_bits_one_success": 18408,
+          "amortized_control_bits_all_candidates": 3918.0
+        },
+        "encrypted_bundle": {
+          "preparation_material_bits": 6144,
+          "activation_material_bits": 384,
+          "gateway_to_serving_bits": 11080,
+          "serving_to_router_bits": 10432,
+          "preparation_control_bits": 22624,
+          "activation_control_bits": 776,
+          "router_cache_encoded_bytes": 1236,
+          "amortized_control_bits_one_success": 23400,
+          "amortized_control_bits_all_candidates": 2190.0
+        }
+      },
+      "timing": {
+        "gateway_prepare": {
+          "loops_per_batch": 100,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 329.723,
+            "min_us": 325.899,
+            "max_us": 337.209,
+            "batch_means_us": [
+              329.791,
+              330.322,
+              333.027,
+              326.101,
+              327.199,
+              337.209,
+              329.723,
+              325.899,
+              328.661
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 64.162,
+            "min_us": 60.604,
+            "max_us": 67.475,
+            "batch_means_us": [
+              63.461,
+              64.162,
+              61.76,
+              64.181,
+              60.604,
+              67.475,
+              66.522,
+              64.923,
+              61.172
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -266.33,
+            "min_us": -271.267,
+            "max_us": -260.976,
+            "batch_means_us": [
+              -266.33,
+              -266.15999999999997,
+              -271.267,
+              -261.92,
+              -266.595,
+              -269.73400000000004,
+              -263.201,
+              -260.976,
+              -267.48900000000003
+            ]
+          }
+        },
+        "router_activation": {
+          "loops_per_batch": 1000,
+          "first_arm": "crt",
+          "crt": {
+            "median_us": 17.300099999999997,
+            "min_us": 17.043200000000002,
+            "max_us": 19.4589,
+            "batch_means_us": [
+              17.4877,
+              17.5336,
+              17.1497,
+              17.300099999999997,
+              17.043200000000002,
+              19.4589,
+              19.104,
+              17.2607,
+              17.0497
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 16.9821,
+            "min_us": 16.4764,
+            "max_us": 18.3825,
+            "batch_means_us": [
+              16.5126,
+              16.5545,
+              16.7144,
+              16.9821,
+              17.0673,
+              17.7793,
+              18.3825,
+              18.110799999999998,
+              16.4764
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -0.5732999999999997,
+            "min_us": -1.6796000000000006,
+            "max_us": 0.8500999999999976,
+            "batch_means_us": [
+              -0.9751000000000012,
+              -0.979099999999999,
+              -0.435299999999998,
+              -0.31799999999999784,
+              0.024099999999997124,
+              -1.6796000000000006,
+              -0.7214999999999989,
+              0.8500999999999976,
+              -0.5732999999999997
+            ]
+          }
+        },
+        "target_crypto": {
+          "loops_per_batch": 1000,
+          "first_arm": "encrypted_bundle",
+          "crt": {
+            "median_us": 25.613799999999998,
+            "min_us": 25.458099999999998,
+            "max_us": 26.3143,
+            "batch_means_us": [
+              25.9363,
+              25.5691,
+              25.5899,
+              25.613799999999998,
+              25.784299999999998,
+              25.458099999999998,
+              26.3143,
+              25.6738,
+              25.5609
+            ]
+          },
+          "encrypted_bundle": {
+            "median_us": 18.8293,
+            "min_us": 18.6326,
+            "max_us": 18.9091,
+            "batch_means_us": [
+              18.8293,
+              18.7999,
+              18.6326,
+              18.639400000000002,
+              18.831799999999998,
+              18.9091,
+              18.904799999999998,
+              18.8747,
+              18.7909
+            ]
+          },
+          "encrypted_minus_crt_us": {
+            "median_us": -6.952500000000001,
+            "min_us": -7.409500000000001,
+            "max_us": -6.5489999999999995,
+            "batch_means_us": [
+              -7.106999999999999,
+              -6.769199999999998,
+              -6.9573,
+              -6.974399999999996,
+              -6.952500000000001,
+              -6.5489999999999995,
+              -7.409500000000001,
+              -6.799099999999999,
+              -6.77
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

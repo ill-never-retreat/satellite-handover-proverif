@@ -1,0 +1,167 @@
+{
+  "clock_tolerance": 1,
+  "expirations": {
+    "A": 3,
+    "B": 4,
+    "C": 7
+  },
+  "local_time": [
+    0,
+    9
+  ],
+  "max_lifetime": 2,
+  "runs": [
+    {
+      "by_action": {
+        "accept": 310,
+        "blocked": 470,
+        "commit_duplicate": 172,
+        "commit_full": 72,
+        "commit_time": 574,
+        "crash": 1797,
+        "hit": 482,
+        "lookup_full": 204,
+        "lookup_time": 1710,
+        "quarantine": 618,
+        "release": 624,
+        "restore": 618,
+        "tick": 1890,
+        "verify": 310
+      },
+      "capacity": 1,
+      "invariant_violations": 0,
+      "labelled_transitions": 9851,
+      "reachable_states": 2415,
+      "shortest_examples": {
+        "blocked": [
+          "0 crash",
+          "0 quarantine",
+          "0 blocked"
+        ],
+        "commit_duplicate": [
+          "0 verify w1 A",
+          "0 verify w2 A",
+          "0 accept w1 A",
+          "0 commit_duplicate w2 A"
+        ],
+        "commit_full": [
+          "0 tick",
+          "1 verify w1 A",
+          "1 verify w2 B",
+          "1 accept w1 A",
+          "1 commit_full w2 B"
+        ],
+        "commit_time": [
+          "0 tick",
+          "1 tick",
+          "2 tick",
+          "3 tick",
+          "4 verify w1 A",
+          "4 tick",
+          "5 commit_time w1 A"
+        ],
+        "lookup_full": [
+          "0 tick",
+          "1 verify w1 A",
+          "1 accept w1 A",
+          "1 lookup_full w2 B"
+        ],
+        "lost_live": [
+          "0 verify w1 A",
+          "0 accept w1 A",
+          "0 crash",
+          "0 quarantine"
+        ],
+        "restore_live": [
+          "0 verify w1 A",
+          "0 accept w1 A",
+          "0 crash",
+          "0 restore"
+        ]
+      }
+    },
+    {
+      "by_action": {
+        "accept": 592,
+        "blocked": 650,
+        "commit_duplicate": 444,
+        "commit_full": 42,
+        "commit_time": 1140,
+        "crash": 3055,
+        "hit": 1142,
+        "lookup_full": 90,
+        "lookup_time": 2286,
+        "quarantine": 834,
+        "release": 1222,
+        "restore": 834,
+        "tick": 3212,
+        "verify": 592
+      },
+      "capacity": 2,
+      "invariant_violations": 0,
+      "labelled_transitions": 16135,
+      "reachable_states": 3889,
+      "shortest_examples": {
+        "blocked": [
+          "0 crash",
+          "0 quarantine",
+          "0 blocked"
+        ],
+        "commit_duplicate": [
+          "0 verify w1 A",
+          "0 verify w2 A",
+          "0 accept w1 A",
+          "0 commit_duplicate w2 A"
+        ],
+        "commit_full": [
+          "0 tick",
+          "1 tick",
+          "2 tick",
+          "3 tick",
+          "4 verify w1 A",
+          "4 accept w1 A",
+          "4 release w1 A",
+          "4 verify w1 B",
+          "4 verify w2 C",
+          "4 accept w1 B",
+          "4 commit_full w2 C"
+        ],
+        "commit_time": [
+          "0 tick",
+          "1 tick",
+          "2 tick",
+          "3 tick",
+          "4 verify w1 A",
+          "4 tick",
+          "5 commit_time w1 A"
+        ],
+        "lookup_full": [
+          "0 tick",
+          "1 tick",
+          "2 tick",
+          "3 tick",
+          "4 verify w1 A",
+          "4 accept w1 A",
+          "4 release w1 A",
+          "4 verify w1 B",
+          "4 accept w1 B",
+          "4 lookup_full w2 C"
+        ],
+        "lost_live": [
+          "0 verify w1 A",
+          "0 accept w1 A",
+          "0 crash",
+          "0 quarantine"
+        ],
+        "restore_live": [
+          "0 verify w1 A",
+          "0 accept w1 A",
+          "0 crash",
+          "0 restore"
+        ]
+      }
+    }
+  ],
+  "wait_through": 4,
+  "workers": 2
+}

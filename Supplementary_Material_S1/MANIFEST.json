@@ -1,0 +1,32 @@
+{
+  "artifact": "Supplementary_Material_S1",
+  "version": "2.0.0",
+  "software": {
+    "verifier": "ProVerif 2.05",
+    "verification_runner": "Python 3.12.16"
+  },
+  "version_scope": "ProVerif models and recorded outputs",
+  "article": "Proactive Key Distribution for One-Message Handover Activation in 6G Integrated Satellite–Terrestrial Networks",
+  "sha256": {
+    "00_Reading_Guide.txt": "dc0b731ca2c143d47c9190c87e087047c14c88954e159ad1659af25b53394bf8",
+    "README.md": "bb706c07093c4abffbfffe7daa5f8300a96d78f4688914f9a72abe10e35c938d",
+    "models/CRT_baseline.pv": "113dd968265060a1e0ba75b8b35d1c8027737b5478879f076e4553c05151fd9e",
+    "models/CRT_candidates_m2.pv": "4d3f5c1de3d2303804ce796f5ed1415a2630e30b5ec7a6bb9329216e7410a5a2",
+    "models/CRT_candidates_m3.pv": "bd99894d96abd9b343762e009db969c03dc8852a4fe267dcbec76c7d0d8e197a",
+    "models/CRT_candidates_m4.pv": "78fa0442f7b2384b9d315d08eda5f19abb4be061c02b68066c2988cc0bfe19c6",
+    "models/CRT_candidates_m5.pv": "f7dc5d532d242312723b5f56d51b2ead4f2eabcc0a64de11829bdc7fff251f35",
+    "models/CRT_modulus_exposure.pv": "0c5c64c9a95db3391b02cc514864ebbbf521bdd7392b8d4273af10645a2f80f8",
+    "models/CRT_non_target_joint_exposure.pv": "76d56f065a47d0a09675a4c7e94089fba113d5457ae3d4d1d0b0392001abf7e0",
+    "models/CRT_serving_compromise.pv": "07ce181f46ad4c88a32ef84774d88379a27bd4c85e44fa8b90c9f6b2c92c100f",
+    "recorded_results/CRT_baseline.result.txt": "e85f137d8cfcaf49f712250bb73882abaa1a25396c11aab31f37992f054be4fb",
+    "recorded_results/CRT_candidates_m2.result.txt": "920c7284b8872629a9670514e1d6a452a99725e1ce6aa2310904b6945799b014",
+    "recorded_results/CRT_candidates_m3.result.txt": "da9bdf971f1ff08a84c914b59a15d9227d0da98d513bb665bc7061272dd7528e",
+    "recorded_results/CRT_candidates_m4.result.txt": "6372534dfa18ccb30faf48d26b7c599ce931d37c8a9986e96842cd58a4a07411",
+    "recorded_results/CRT_candidates_m5.result.txt": "44830073bf71afb6adb6198800d2b309ca8d6ef3b2c6ee5a403a95384f2c9466",
+    "recorded_results/CRT_modulus_exposure.result.txt": "5b5248cfb69e3b306b72c73059e1353ec874b86129bf842379253e5dd4d00669",
+    "recorded_results/CRT_non_target_joint_exposure.result.txt": "5b1f14dbb54a3fcdb4e05e6fce6a7601cac0e2fa9bca4171ff2050706d0b59dc",
+    "recorded_results/CRT_serving_compromise.result.txt": "e7a81b7b2953e9b0e46a29897a2373cd716a7b30e7bf2224873c6a2ad886f93a",
+    "recorded_results/results.json": "a98a941c54854ce8bbe02f19928a2d3fb679a07fb0ef52eb237fc94c661683e4",
+    "run_models.py": "9f6d98f6e573c36666a027fe46bf3023ffbea22e2ba300bbbbeb035018d97023"
+  }
+}

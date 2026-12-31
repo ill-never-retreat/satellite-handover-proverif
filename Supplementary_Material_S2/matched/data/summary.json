@@ -1,0 +1,3921 @@
+{
+  "config": {
+    "per_cohort": 5000,
+    "seed": 202612012,
+    "protocols": [
+      "CRT",
+      "AHA",
+      "LPHA",
+      "AHA-cache",
+      "AHA-on-demand"
+    ],
+    "horizon_ms": 1000,
+    "timeout_ms": 50,
+    "one_way_ms": 10,
+    "bitrate": 1000000,
+    "service_request_B": 256,
+    "service_response_B": 32
+  },
+  "bootstrap_repetitions": 500,
+  "bootstrap_seed": 202612013,
+  "arms": {
+    "CRT": {
+      "normal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 45.46972094,
+          "p95": 45.510005,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 5000,
+          "mean": 22.760294599999998,
+          "p95": 59.42664,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "verified_return": {
+          "n": 5000,
+          "mean": 33.27360882,
+          "p95": 69.945615,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "full_return": {
+          "n": 5000,
+          "mean": 178.20960882,
+          "p95": 204.66850499999998,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.000767701945057082
+          ]
+        },
+        "attempts": 1.0,
+        "accepted_attempts": 1.0,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 2.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 1296.0,
+        "radio_down": 1976.0,
+        "gw": 3088.0,
+        "isl": 0.0,
+        "bits": 6388.16,
+        "setup_share": 28.16,
+        "counts": {
+          "cold": 974,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {},
+        "stages": {
+          "crt.activation": 872.0,
+          "crt.downlink": 2400.0,
+          "crt.forward": 1752.0,
+          "crt.relay": 688.0,
+          "crt.request": 424.0,
+          "service.return": 224.0
+        },
+        "short_horizon_500": {
+          "first_accept": 5000,
+          "verified_return": 5000
+        }
+      },
+      "loss": {
+        "N": 5000,
+        "ready": {
+          "n": 4946,
+          "mean": 69.80950293166194,
+          "p95": 231.7278,
+          "wilson95": [
+            0.9859360701821911,
+            0.991712810234765
+          ]
+        },
+        "first_accept": {
+          "n": 4802,
+          "mean": 131.91394987505205,
+          "p95": 318.548945,
+          "wilson95": [
+            0.9546315666979025,
+            0.9654615333510891
+          ]
+        },
+        "verified_return": {
+          "n": 4692,
+          "mean": 204.0309083759591,
+          "p95": 329.484615,
+          "wilson95": [
+            0.9313933104044382,
+            0.9447335685301358
+          ]
+        },
+        "full_return": {
+          "n": 4692,
+          "mean": 348.5066117007673,
+          "p95": 509.4583,
+          "wilson95": [
+            0.9313933104044382,
+            0.9447335685301358
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.000767701945057082
+          ]
+        },
+        "attempts": 2.9042,
+        "accepted_attempts": 1.628,
+        "drained": 0.4914,
+        "reissued": 0.4406,
+        "unused": 1.3852,
+        "failed_transmissions": 3.5116,
+        "radio_up": 3795.6432,
+        "radio_down": 3510.5632,
+        "gw": 5555.9296,
+        "isl": 0.0,
+        "bits": 12890.296000000002,
+        "setup_share": 28.16,
+        "counts": {
+          "cold": 990,
+          "lost": 4685,
+          "attempted_recovery": 2457,
+          "remedied": 2203,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 3878,
+          "accepted_without_return": 110,
+          "returned_after_drain": 2203,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1626
+        },
+        "failure_reason_counts": {
+          "deadline_after_crt.request_lost": 203,
+          "deadline_after_crt.forward_lost": 87,
+          "deadline_after_crt.downlink_censored": 17,
+          "deadline_after_crt.downlink_received": 1
+        },
+        "stages": {
+          "crt.activation": 2532.4624,
+          "crt.downlink": 4318.08,
+          "crt.forward": 3145.8912,
+          "crt.relay": 1237.8496,
+          "crt.request": 1263.1808,
+          "service.return": 364.672
+        },
+        "short_horizon_500": {
+          "first_accept": 4802,
+          "verified_return": 4692
+        }
+      },
+      "withdrawal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 45.4725174,
+          "p95": 45.512710000000006,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 4621,
+          "mean": 216.99174409846353,
+          "p95": 301.058973,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "verified_return": {
+          "n": 4621,
+          "mean": 227.50561163795714,
+          "p95": 311.568873,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "full_return": {
+          "n": 4621,
+          "mean": 370.1500608913655,
+          "p95": 489.230111,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.000767701945057082
+          ]
+        },
+        "attempts": 0.9242,
+        "accepted_attempts": 0.9242,
+        "drained": 0.0,
+        "reissued": 0.9242,
+        "unused": 4.8484,
+        "failed_transmissions": 0.0,
+        "radio_up": 1621.7632,
+        "radio_down": 3578.2192,
+        "gw": 5941.9296,
+        "isl": 0.0,
+        "bits": 11170.072000000004,
+        "setup_share": 28.16,
+        "counts": {
+          "cold": 1031,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 4621,
+          "discarded": 4621,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 4621,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "crt.activation": 805.9024,
+          "crt.downlink": 4618.08,
+          "crt.forward": 3371.1984,
+          "crt.relay": 1323.8496,
+          "crt.request": 815.8608,
+          "service.return": 207.0208
+        },
+        "short_horizon_500": {
+          "first_accept": 4621,
+          "verified_return": 4621
+        }
+      },
+      "all": {
+        "N": 15000,
+        "ready": {
+          "n": 14946,
+          "mean": 53.52529059280075,
+          "p95": 95.91305,
+          "wilson95": [
+            0.9953061852210566,
+            0.9972396265213791
+          ]
+        },
+        "first_accept": {
+          "n": 14423,
+          "mean": 121.33197738189003,
+          "p95": 296.2766846,
+          "wilson95": [
+            0.9583355878145241,
+            0.9644947445374614
+          ]
+        },
+        "verified_return": {
+          "n": 14313,
+          "mean": 151.95867376364143,
+          "p95": 310.0233012,
+          "wilson95": [
+            0.9507366651189925,
+            0.9574307556977167
+          ]
+        },
+        "full_return": {
+          "n": 14313,
+          "mean": 296.0039472912038,
+          "p95": 480.4040152,
+          "wilson95": [
+            0.9507366651189925,
+            0.9574307556977167
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.00025603168570109995
+          ]
+        },
+        "attempts": 1.6094666666666666,
+        "accepted_attempts": 1.1840666666666666,
+        "drained": 0.1638,
+        "reissued": 0.45493333333333336,
+        "unused": 2.7445333333333335,
+        "failed_transmissions": 1.1705333333333334,
+        "radio_up": 2237.802133333333,
+        "radio_down": 3021.5941333333335,
+        "gw": 4861.953066666667,
+        "isl": 0.0,
+        "bits": 10149.509333333335,
+        "setup_share": 28.160000000000007,
+        "counts": {
+          "cold": 2995,
+          "lost": 4685,
+          "attempted_recovery": 2457,
+          "remedied": 6824,
+          "discarded": 4621,
+          "reset": 0,
+          "retried": 3878,
+          "accepted_without_return": 110,
+          "returned_after_drain": 2203,
+          "returned_after_discard": 4621,
+          "multiple_accepts": 1626
+        },
+        "failure_reason_counts": {
+          "deadline_after_crt.request_lost": 203,
+          "deadline_after_crt.forward_lost": 87,
+          "deadline_after_crt.downlink_censored": 17,
+          "deadline_after_crt.downlink_received": 1,
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "crt.activation": 1403.4549333333334,
+          "crt.downlink": 3778.72,
+          "crt.forward": 2756.3632,
+          "crt.relay": 1083.2330666666667,
+          "crt.request": 834.3472,
+          "service.return": 265.2309333333333
+        },
+        "short_horizon_500": {
+          "first_accept": 14423,
+          "verified_return": 14313
+        }
+      }
+    },
+    "AHA": {
+      "normal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 36.212937100000005,
+          "p95": 36.534005,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 5000,
+          "mean": 28.542594219999998,
+          "p95": 57.79932,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "verified_return": {
+          "n": 5000,
+          "mean": 41.33078102,
+          "p95": 70.58630000000001,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "full_return": {
+          "n": 5000,
+          "mean": 186.26678102,
+          "p95": 214.34810499999998,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "native": {
+          "n": 5000,
+          "mean": 18.34868934,
+          "p95": 47.60542,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "attempts": 1.0,
+        "accepted_attempts": 1.0,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 1616.0,
+        "radio_down": 2312.0,
+        "gw": 0.0,
+        "isl": 1224.0,
+        "bits": 5249.919999999998,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 974,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {},
+        "stages": {
+          "aha.access.down": 1312.0,
+          "aha.access.up": 1200.0,
+          "aha.challenge": 776.0,
+          "aha.final": 192.0,
+          "aha.vector": 1224.0,
+          "service.request": 224.0,
+          "service.return": 224.0
+        },
+        "short_horizon_500": {
+          "first_accept": 5000,
+          "verified_return": 5000
+        }
+      },
+      "loss": {
+        "N": 5000,
+        "ready": {
+          "n": 4946,
+          "mean": 60.97689656287909,
+          "p95": 229.238625,
+          "wilson95": [
+            0.9859360701821911,
+            0.991712810234765
+          ]
+        },
+        "first_accept": {
+          "n": 4765,
+          "mean": 147.3406314165792,
+          "p95": 271.14529999999996,
+          "wilson95": [
+            0.9467779582055721,
+            0.9585265038322061
+          ]
+        },
+        "verified_return": {
+          "n": 4674,
+          "mean": 206.8676494223363,
+          "p95": 296.340355,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "full_return": {
+          "n": 4674,
+          "mean": 351.2065454428755,
+          "p95": 463.878615,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "native": {
+          "n": 4862,
+          "mean": 88.20236528177705,
+          "p95": 260.688085,
+          "wilson95": [
+            0.9674837353935127,
+            0.9765909398087974
+          ]
+        },
+        "attempts": 3.6912,
+        "accepted_attempts": 1.2,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 4.1978,
+        "radio_up": 2787.2192,
+        "radio_down": 4710.7104,
+        "gw": 0.0,
+        "isl": 4518.0288,
+        "bits": 12113.8784,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 990,
+          "lost": 4999,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 4191,
+          "accepted_without_return": 91,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1235
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.challenge_lost": 136,
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 50,
+          "deadline_after_aha.access.up_lost": 36,
+          "deadline_after_service.request_lost": 5
+        },
+        "stages": {
+          "aha.access.down": 1614.2848,
+          "aha.access.up": 1943.04,
+          "aha.challenge": 2856.6112,
+          "aha.final": 391.296,
+          "aha.vector": 4518.0288,
+          "service.request": 452.8832,
+          "service.return": 239.8144
+        },
+        "short_horizon_500": {
+          "first_accept": 4765,
+          "verified_return": 4674
+        }
+      },
+      "withdrawal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 36.21849914,
+          "p95": 36.54751,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 4621,
+          "mean": 202.8934721659814,
+          "p95": 288.878854,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "verified_return": {
+          "n": 4621,
+          "mean": 215.68389315710886,
+          "p95": 301.669554,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "full_return": {
+          "n": 4621,
+          "mean": 358.3283424105172,
+          "p95": 477.801163,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "native": {
+          "n": 4621,
+          "mean": 192.69952429755466,
+          "p95": 278.685154,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "attempts": 0.9242,
+        "accepted_attempts": 0.9242,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 2140.7872,
+        "radio_down": 2844.4432,
+        "gw": 0.0,
+        "isl": 2355.2208,
+        "bits": 7438.3712,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 1031,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 2318,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "aha.access.down": 1920.2432,
+          "aha.access.up": 1756.32,
+          "aha.challenge": 717.1792,
+          "aha.final": 177.4464,
+          "aha.vector": 2355.2208,
+          "service.request": 207.0208,
+          "service.return": 207.0208
+        },
+        "short_horizon_500": {
+          "first_accept": 4621,
+          "verified_return": 4621
+        }
+      },
+      "all": {
+        "N": 15000,
+        "ready": {
+          "n": 14946,
+          "mean": 44.409802729827376,
+          "p95": 87.879125,
+          "wilson95": [
+            0.9953061852210566,
+            0.9972396265213791
+          ]
+        },
+        "first_accept": {
+          "n": 14386,
+          "mean": 123.89558005554011,
+          "p95": 274.99242000000004,
+          "wilson95": [
+            0.9557765840973339,
+            0.9621216780109675
+          ]
+        },
+        "verified_return": {
+          "n": 14295,
+          "mean": 151.81731855746764,
+          "p95": 292.6004476,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "full_return": {
+          "n": 14295,
+          "mean": 295.81731855746773,
+          "p95": 463.89938,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "native": {
+          "n": 14483,
+          "mean": 97.42787050189877,
+          "p95": 261.12426,
+          "wilson95": [
+            0.9624927361883915,
+            0.9683355479101083
+          ]
+        },
+        "attempts": 1.8718,
+        "accepted_attempts": 1.0414,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.3992666666666667,
+        "radio_up": 2181.335466666667,
+        "radio_down": 3289.0512,
+        "gw": 0.0,
+        "isl": 2699.0832,
+        "bits": 8267.389866666666,
+        "setup_share": 97.92000000000002,
+        "counts": {
+          "cold": 2995,
+          "lost": 4999,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 2318,
+          "retried": 4191,
+          "accepted_without_return": 91,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1235
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.challenge_lost": 136,
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 50,
+          "deadline_after_aha.access.up_lost": 36,
+          "deadline_after_service.request_lost": 5,
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "aha.access.down": 1615.5093333333334,
+          "aha.access.up": 1633.12,
+          "aha.challenge": 1449.9301333333333,
+          "aha.final": 253.5808,
+          "aha.vector": 2699.0832,
+          "service.request": 294.63466666666665,
+          "service.return": 223.61173333333332
+        },
+        "short_horizon_500": {
+          "first_accept": 14386,
+          "verified_return": 14295
+        }
+      }
+    },
+    "LPHA": {
+      "normal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 11.184,
+          "p95": 11.184,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 5000,
+          "mean": 23.96169342,
+          "p95": 33.1807,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "verified_return": {
+          "n": 5000,
+          "mean": 59.20669787999999,
+          "p95": 68.44741,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "full_return": {
+          "n": 5000,
+          "mean": 204.14269788,
+          "p95": 238.19467500000002,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "native": {
+          "n": 5000,
+          "mean": 36.40677434,
+          "p95": 45.639785,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "attempts": 1.0,
+        "accepted_attempts": 1.0,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 2624.0,
+        "radio_down": 2784.0,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 5667.84,
+        "setup_share": 259.84,
+        "counts": {
+          "cold": 974,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {},
+        "stages": {
+          "lpha.broadcast": 1184.0,
+          "lpha.reply": 1376.0,
+          "lpha.request": 2400.0,
+          "service.request": 224.0,
+          "service.return": 224.0
+        },
+        "short_horizon_500": {
+          "first_accept": 5000,
+          "verified_return": 5000
+        }
+      },
+      "loss": {
+        "N": 5000,
+        "ready": {
+          "n": 4980,
+          "mean": 21.17413012048193,
+          "p95": 113.552,
+          "wilson95": [
+            0.9938293823892882,
+            0.9974090572812152
+          ]
+        },
+        "first_accept": {
+          "n": 4809,
+          "mean": 117.2265046371387,
+          "p95": 267.56419999999997,
+          "wilson95": [
+            0.9561227277633485,
+            0.9667682227201969
+          ]
+        },
+        "verified_return": {
+          "n": 4674,
+          "mean": 226.89537267864785,
+          "p95": 319.81313499999993,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "full_return": {
+          "n": 4674,
+          "mean": 371.23426869918694,
+          "p95": 496.78579499999995,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "native": {
+          "n": 4692,
+          "mean": 193.0551163469736,
+          "p95": 295.82462,
+          "wilson95": [
+            0.9313933104044382,
+            0.9447335685301358
+          ]
+        },
+        "attempts": 4.3984,
+        "accepted_attempts": 1.5098,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 3.7372,
+        "radio_up": 7571.7824,
+        "radio_down": 6529.3888,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 14361.0112,
+        "setup_share": 259.84,
+        "counts": {
+          "cold": 990,
+          "lost": 5000,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 4684,
+          "accepted_without_return": 135,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 2085
+        },
+        "failure_reason_counts": {
+          "deadline_after_lpha.request_lost": 212,
+          "deadline_after_lpha.broadcast_lost": 114
+        },
+        "stages": {
+          "lpha.broadcast": 4242.5088,
+          "lpha.reply": 2077.4848,
+          "lpha.request": 7348.32,
+          "service.request": 223.4624,
+          "service.return": 209.3952
+        },
+        "short_horizon_500": {
+          "first_accept": 4809,
+          "verified_return": 4674
+        }
+      },
+      "withdrawal": {
+        "N": 5000,
+        "ready": {
+          "n": 4928,
+          "mean": 41.483144226461036,
+          "p95": 211.42466034999993,
+          "wilson95": [
+            0.9819053529094384,
+            0.9885490549615223
+          ]
+        },
+        "first_accept": {
+          "n": 4621,
+          "mean": 190.66335649837697,
+          "p95": 274.468563,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "verified_return": {
+          "n": 4621,
+          "mean": 225.91210369595325,
+          "p95": 309.670763,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "full_return": {
+          "n": 4621,
+          "mean": 368.5565529493616,
+          "p95": 487.395604,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "native": {
+          "n": 4621,
+          "mean": 203.11205574096513,
+          "p95": 286.872163,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "attempts": 0.9242,
+        "accepted_attempts": 0.9242,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 2425.1008,
+        "radio_down": 3512.832,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 6197.772799999999,
+        "setup_share": 259.84,
+        "counts": {
+          "cold": 1031,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "lpha.broadcast": 2034.112,
+          "lpha.reply": 1271.6992,
+          "lpha.request": 2218.08,
+          "service.request": 207.0208,
+          "service.return": 207.0208
+        },
+        "short_horizon_500": {
+          "first_accept": 4621,
+          "verified_return": 4621
+        }
+      },
+      "all": {
+        "N": 15000,
+        "ready": {
+          "n": 14908,
+          "mean": 24.536899835524554,
+          "p95": 156.82487089999998,
+          "wilson95": [
+            0.992484560051688,
+            0.9949958822512889
+          ]
+        },
+        "first_accept": {
+          "n": 14430,
+          "mean": 108.42731103804576,
+          "p95": 266.05268,
+          "wilson95": [
+            0.9588200984227452,
+            0.9649433282996668
+          ]
+        },
+        "verified_return": {
+          "n": 14295,
+          "mean": 167.9246094773697,
+          "p95": 310.7733530999999,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "full_return": {
+          "n": 14295,
+          "mean": 311.9246094773697,
+          "p95": 483.78501,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "native": {
+          "n": 14313,
+          "mean": 141.5796330034933,
+          "p95": 287.2456362,
+          "wilson95": [
+            0.9507366651189925,
+            0.9574307556977167
+          ]
+        },
+        "attempts": 2.1075333333333335,
+        "accepted_attempts": 1.1446666666666667,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.2457333333333334,
+        "radio_up": 4206.961066666667,
+        "radio_down": 4275.406933333334,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 8742.207999999999,
+        "setup_share": 259.8400000000001,
+        "counts": {
+          "cold": 2995,
+          "lost": 5000,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 4684,
+          "accepted_without_return": 135,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 2085
+        },
+        "failure_reason_counts": {
+          "deadline_after_lpha.request_lost": 212,
+          "deadline_after_lpha.broadcast_lost": 114,
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "lpha.broadcast": 2486.8736,
+          "lpha.reply": 1575.0613333333333,
+          "lpha.request": 3988.8,
+          "service.request": 218.16106666666667,
+          "service.return": 213.472
+        },
+        "short_horizon_500": {
+          "first_accept": 14430,
+          "verified_return": 14295
+        }
+      }
+    },
+    "AHA-cache": {
+      "normal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 35.891464299999996,
+          "p95": 36.21196,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 5000,
+          "mean": 28.481826780000002,
+          "p95": 57.475004999999996,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "verified_return": {
+          "n": 5000,
+          "mean": 41.2696309,
+          "p95": 70.26320000000001,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "full_return": {
+          "n": 5000,
+          "mean": 186.2056309,
+          "p95": 214.34730499999998,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "native": {
+          "n": 5000,
+          "mean": 18.2878643,
+          "p95": 47.28111,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "attempts": 1.0,
+        "accepted_attempts": 1.0,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 1616.0,
+        "radio_down": 2312.0,
+        "gw": 0.0,
+        "isl": 904.0,
+        "bits": 4929.919999999998,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 974,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {},
+        "stages": {
+          "aha.access.down": 1312.0,
+          "aha.access.up": 1200.0,
+          "aha.challenge": 776.0,
+          "aha.final": 192.0,
+          "aha.vector": 904.0,
+          "service.request": 224.0,
+          "service.return": 224.0
+        },
+        "short_horizon_500": {
+          "first_accept": 5000,
+          "verified_return": 5000
+        }
+      },
+      "loss": {
+        "N": 5000,
+        "ready": {
+          "n": 4946,
+          "mean": 60.62879880711686,
+          "p95": 228.973425,
+          "wilson95": [
+            0.9859360701821911,
+            0.991712810234765
+          ]
+        },
+        "first_accept": {
+          "n": 4765,
+          "mean": 147.10523592864638,
+          "p95": 269.93374,
+          "wilson95": [
+            0.9467779582055721,
+            0.9585265038322061
+          ]
+        },
+        "verified_return": {
+          "n": 4674,
+          "mean": 206.63094073598631,
+          "p95": 295.07101,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "full_return": {
+          "n": 4674,
+          "mean": 350.96983675652547,
+          "p95": 462.630905,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "native": {
+          "n": 4862,
+          "mean": 88.05633259975319,
+          "p95": 259.42977499999995,
+          "wilson95": [
+            0.9674837353935127,
+            0.9765909398087974
+          ]
+        },
+        "attempts": 3.7,
+        "accepted_attempts": 1.2004,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 4.2064,
+        "radio_up": 2787.5808,
+        "radio_down": 4716.1904,
+        "gw": 0.0,
+        "isl": 3344.8,
+        "bits": 10946.4912,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 990,
+          "lost": 4999,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 4192,
+          "accepted_without_return": 91,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1237
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.challenge_lost": 134,
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 57,
+          "deadline_after_aha.access.up_lost": 36
+        },
+        "stages": {
+          "aha.access.down": 1614.0224,
+          "aha.access.up": 1942.32,
+          "aha.challenge": 2862.3536,
+          "aha.final": 391.7952,
+          "aha.vector": 3344.8,
+          "service.request": 453.4656,
+          "service.return": 239.8144
+        },
+        "short_horizon_500": {
+          "first_accept": 4765,
+          "verified_return": 4674
+        }
+      },
+      "withdrawal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 35.90131754,
+          "p95": 36.23972,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 4621,
+          "mean": 202.57312165743346,
+          "p95": 288.608203,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "verified_return": {
+          "n": 4621,
+          "mean": 215.36363619974028,
+          "p95": 301.394603,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "full_return": {
+          "n": 4621,
+          "mean": 358.0080854531487,
+          "p95": 477.546359,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "native": {
+          "n": 4621,
+          "mean": 192.37917772754815,
+          "p95": 278.414203,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "attempts": 0.9242,
+        "accepted_attempts": 0.9242,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 2140.7872,
+        "radio_down": 2844.4432,
+        "gw": 0.0,
+        "isl": 1739.4768,
+        "bits": 6822.6272,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 1031,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 2318,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "aha.access.down": 1920.2432,
+          "aha.access.up": 1756.32,
+          "aha.challenge": 717.1792,
+          "aha.final": 177.4464,
+          "aha.vector": 1739.4768,
+          "service.request": 207.0208,
+          "service.return": 207.0208
+        },
+        "short_horizon_500": {
+          "first_accept": 4621,
+          "verified_return": 4621
+        }
+      },
+      "all": {
+        "N": 15000,
+        "ready": {
+          "n": 14946,
+          "mean": 44.08095464338284,
+          "p95": 87.527675,
+          "wilson95": [
+            0.9953061852210566,
+            0.9972396265213791
+          ]
+        },
+        "first_accept": {
+          "n": 14386,
+          "mean": 123.69358948137076,
+          "p95": 274.61967649999997,
+          "wilson95": [
+            0.9557765840973339,
+            0.9621216780109675
+          ]
+        },
+        "verified_return": {
+          "n": 14295,
+          "mean": 151.61500765155648,
+          "p95": 292.3595415,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "full_return": {
+          "n": 14295,
+          "mean": 295.6150076515565,
+          "p95": 462.79771,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "native": {
+          "n": 14483,
+          "mean": 97.25563701436167,
+          "p95": 260.63326490000003,
+          "wilson95": [
+            0.9624927361883915,
+            0.9683355479101083
+          ]
+        },
+        "attempts": 1.8747333333333334,
+        "accepted_attempts": 1.0415333333333334,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.4021333333333332,
+        "radio_up": 2181.456,
+        "radio_down": 3290.8778666666667,
+        "gw": 0.0,
+        "isl": 1996.0922666666668,
+        "bits": 7566.3461333333335,
+        "setup_share": 97.92000000000002,
+        "counts": {
+          "cold": 2995,
+          "lost": 4999,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 2318,
+          "retried": 4192,
+          "accepted_without_return": 91,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1237
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.challenge_lost": 134,
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 57,
+          "deadline_after_aha.access.up_lost": 36,
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "aha.access.down": 1615.4218666666666,
+          "aha.access.up": 1632.88,
+          "aha.challenge": 1451.8442666666667,
+          "aha.final": 253.7472,
+          "aha.vector": 1996.0922666666668,
+          "service.request": 294.8288,
+          "service.return": 223.61173333333332
+        },
+        "short_horizon_500": {
+          "first_accept": 14386,
+          "verified_return": 14295
+        }
+      }
+    },
+    "AHA-on-demand": {
+      "normal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 24.97833194,
+          "p95": 25.292015000000003,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 5000,
+          "mean": 37.58501218,
+          "p95": 57.80236,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "verified_return": {
+          "n": 5000,
+          "mean": 50.37316812,
+          "p95": 70.59403999999999,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "full_return": {
+          "n": 5000,
+          "mean": 195.30916812,
+          "p95": 225.58450499999998,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "native": {
+          "n": 5000,
+          "mean": 27.391137220000005,
+          "p95": 47.60866,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "attempts": 1.0,
+        "accepted_attempts": 1.0,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 1616.0,
+        "radio_down": 2312.0,
+        "gw": 0.0,
+        "isl": 1224.0,
+        "bits": 5249.919999999998,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 974,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {},
+        "stages": {
+          "aha.access.down": 1312.0,
+          "aha.access.up": 1200.0,
+          "aha.challenge": 776.0,
+          "aha.final": 192.0,
+          "aha.vector": 1224.0,
+          "service.request": 224.0,
+          "service.return": 224.0
+        },
+        "short_horizon_500": {
+          "first_accept": 5000,
+          "verified_return": 5000
+        }
+      },
+      "loss": {
+        "N": 5000,
+        "ready": {
+          "n": 4946,
+          "mean": 49.73686433481601,
+          "p95": 218.04017499999998,
+          "wilson95": [
+            0.9859360701821911,
+            0.991712810234765
+          ]
+        },
+        "first_accept": {
+          "n": 4674,
+          "mean": 195.2268697903295,
+          "p95": 282.235295,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "verified_return": {
+          "n": 4674,
+          "mean": 208.01626127513907,
+          "p95": 295.034235,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "full_return": {
+          "n": 4674,
+          "mean": 352.3551572956782,
+          "p95": 474.864735,
+          "wilson95": [
+            0.9276176956598909,
+            0.9413147107286874
+          ]
+        },
+        "native": {
+          "n": 4765,
+          "mean": 138.15913469045122,
+          "p95": 271.98632000000003,
+          "wilson95": [
+            0.9467779582055721,
+            0.9585265038322061
+          ]
+        },
+        "attempts": 3.6606,
+        "accepted_attempts": 0.9348,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 4.111,
+        "radio_up": 2664.8416,
+        "radio_down": 4635.7488,
+        "gw": 0.0,
+        "isl": 4480.5744,
+        "bits": 11879.0848,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 990,
+          "lost": 4999,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 4191,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.vector_censored": 184,
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.access.up_lost": 36,
+          "deadline_after_service.request_lost": 7
+        },
+        "stages": {
+          "aha.access.down": 1614.2848,
+          "aha.access.up": 1942.8,
+          "aha.challenge": 2812.0688,
+          "aha.final": 334.9248,
+          "aha.vector": 4480.5744,
+          "service.request": 387.1168,
+          "service.return": 209.3952
+        },
+        "short_horizon_500": {
+          "first_accept": 4674,
+          "verified_return": 4674
+        }
+      },
+      "withdrawal": {
+        "N": 5000,
+        "ready": {
+          "n": 5000,
+          "mean": 24.99127714,
+          "p95": 25.325045,
+          "wilson95": [
+            0.9992322980549431,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 4621,
+          "mean": 202.8968046481281,
+          "p95": 288.887203,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "verified_return": {
+          "n": 4621,
+          "mean": 215.6872291233499,
+          "p95": 301.674457,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "full_return": {
+          "n": 4621,
+          "mean": 358.33167837675825,
+          "p95": 477.851263,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "native": {
+          "n": 4621,
+          "mean": 192.7028559790089,
+          "p95": 278.693603,
+          "wilson95": [
+            0.9165335695999793,
+            0.9312151120698343
+          ]
+        },
+        "attempts": 0.9242,
+        "accepted_attempts": 0.9242,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 0.0,
+        "radio_up": 2140.7872,
+        "radio_down": 2844.4432,
+        "gw": 0.0,
+        "isl": 1131.2208,
+        "bits": 6214.3712,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 1031,
+          "lost": 0,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 2318,
+          "retried": 0,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "aha.access.down": 1920.2432,
+          "aha.access.up": 1756.32,
+          "aha.challenge": 717.1792,
+          "aha.final": 177.4464,
+          "aha.vector": 1131.2208,
+          "service.request": 207.0208,
+          "service.return": 207.0208
+        },
+        "short_horizon_500": {
+          "first_accept": 4621,
+          "verified_return": 4621
+        }
+      },
+      "all": {
+        "N": 15000,
+        "ready": {
+          "n": 14946,
+          "mean": 33.17587156429814,
+          "p95": 76.64785,
+          "wilson95": [
+            0.9953061852210566,
+            0.9972396265213791
+          ]
+        },
+        "first_accept": {
+          "n": 14295,
+          "mean": 142.56744208317593,
+          "p95": 282.05530999999996,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "verified_return": {
+          "n": 14295,
+          "mean": 155.35673533256383,
+          "p95": 294.84566,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "full_return": {
+          "n": 14295,
+          "mean": 299.3567353325639,
+          "p95": 474.766,
+          "wilson95": [
+            0.9494956010337705,
+            0.9562724342589841
+          ]
+        },
+        "native": {
+          "n": 14386,
+          "mean": 117.18086058522174,
+          "p95": 271.849775,
+          "wilson95": [
+            0.9557765840973339,
+            0.9621216780109675
+          ]
+        },
+        "attempts": 1.8616,
+        "accepted_attempts": 0.953,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.3703333333333334,
+        "radio_up": 2140.542933333333,
+        "radio_down": 3264.064,
+        "gw": 0.0,
+        "isl": 2278.5984,
+        "bits": 7781.125333333333,
+        "setup_share": 97.92000000000002,
+        "counts": {
+          "cold": 2995,
+          "lost": 4999,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 2318,
+          "retried": 4191,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.vector_censored": 184,
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.access.up_lost": 36,
+          "deadline_after_service.request_lost": 7,
+          "no_replacement_by_horizon": 379
+        },
+        "stages": {
+          "aha.access.down": 1615.5093333333334,
+          "aha.access.up": 1633.04,
+          "aha.challenge": 1435.0826666666667,
+          "aha.final": 234.7904,
+          "aha.vector": 2278.5984,
+          "service.request": 272.71253333333334,
+          "service.return": 213.472
+        },
+        "short_horizon_500": {
+          "first_accept": 14295,
+          "verified_return": 14295
+        }
+      }
+    }
+  },
+  "uncertainty": {
+    "all": {
+      "CRT.first_accept.p95": {
+        "value": 296.2766846,
+        "interval95": [
+          295.039011545,
+          298.05509826749983
+        ]
+      },
+      "CRT.verified_return.p95": {
+        "value": 310.0233012,
+        "interval95": [
+          307.68907827,
+          311.769859855
+        ]
+      },
+      "AHA.first_accept.p95": {
+        "value": 274.99242000000004,
+        "interval95": [
+          273.0453825574999,
+          276.91514716625
+        ]
+      },
+      "AHA.verified_return.p95": {
+        "value": 292.6004476,
+        "interval95": [
+          290.582597,
+          294.3161991
+        ]
+      },
+      "LPHA.first_accept.p95": {
+        "value": 266.05268,
+        "interval95": [
+          265.737870875,
+          266.83521
+        ]
+      },
+      "LPHA.verified_return.p95": {
+        "value": 310.7733530999999,
+        "interval95": [
+          308.9649431825,
+          312.24562564999997
+        ]
+      },
+      "AHA-cache.first_accept.p95": {
+        "value": 274.61967649999997,
+        "interval95": [
+          272.7553081874999,
+          276.64777858875
+        ]
+      },
+      "AHA-cache.verified_return.p95": {
+        "value": 292.3595415,
+        "interval95": [
+          290.30983584499995,
+          293.9856
+        ]
+      },
+      "AHA-on-demand.first_accept.p95": {
+        "value": 282.05530999999996,
+        "interval95": [
+          282.038950375,
+          282.0884
+        ]
+      },
+      "AHA-on-demand.verified_return.p95": {
+        "value": 294.84566,
+        "interval95": [
+          294.82595537500004,
+          294.878708375
+        ]
+      },
+      "CRT-minus-AHA.first_accept": {
+        "value": -2.2921633254553035,
+        "interval95": [
+          -2.941891429403627,
+          -1.518111818180976
+        ],
+        "matched_n": 14386
+      },
+      "CRT-minus-AHA.verified_return": {
+        "value": 0.2994798880727529,
+        "interval95": [
+          -0.24877298369531006,
+          0.8481624042861823
+        ],
+        "matched_n": 14295
+      },
+      "CRT-minus-AHA.bits": {
+        "value": 1882.119466666666,
+        "interval95": [
+          1830.3598799999995,
+          1942.2613466666662
+        ],
+        "matched_n": 15000
+      },
+      "CRT-minus-LPHA.first_accept": {
+        "value": 12.86793742633294,
+        "interval95": [
+          12.44389504745243,
+          13.27293512478696
+        ],
+        "matched_n": 14423
+      },
+      "CRT-minus-LPHA.verified_return": {
+        "value": -15.807811031829312,
+        "interval95": [
+          -16.362091091346088,
+          -15.211941755399025
+        ],
+        "matched_n": 14295
+      },
+      "CRT-minus-LPHA.bits": {
+        "value": 1407.3013333333333,
+        "interval95": [
+          1348.9489466666666,
+          1471.1950266666665
+        ],
+        "matched_n": 15000
+      },
+      "CRT-minus-AHA-cache.first_accept": {
+        "value": -2.0901727512859725,
+        "interval95": [
+          -2.7259434172871733,
+          -1.3051262851266385
+        ],
+        "matched_n": 14386
+      },
+      "CRT-minus-AHA-cache.verified_return": {
+        "value": 0.5017907939839099,
+        "interval95": [
+          -0.030678744593388253,
+          1.063108040573685
+        ],
+        "matched_n": 14295
+      },
+      "CRT-minus-AHA-cache.bits": {
+        "value": 2583.1631999999995,
+        "interval95": [
+          2531.347453333333,
+          2643.468293333333
+        ],
+        "matched_n": 15000
+      },
+      "CRT-minus-AHA-on-demand.first_accept": {
+        "value": -20.28972512766702,
+        "interval95": [
+          -21.165106507940454,
+          -19.254519835867125
+        ],
+        "matched_n": 14295
+      },
+      "CRT-minus-AHA-on-demand.verified_return": {
+        "value": -3.239936887023434,
+        "interval95": [
+          -3.8286575319685836,
+          -2.651900888623512
+        ],
+        "matched_n": 14295
+      },
+      "CRT-minus-AHA-on-demand.bits": {
+        "value": 2368.3839999999996,
+        "interval95": [
+          2315.2903999999994,
+          2425.3186933333327
+        ],
+        "matched_n": 15000
+      }
+    },
+    "normal": {
+      "CRT.first_accept.p95": {
+        "value": 59.42664,
+        "interval95": [
+          59.386705,
+          59.462418375
+        ]
+      },
+      "CRT.verified_return.p95": {
+        "value": 69.945615,
+        "interval95": [
+          69.90394275,
+          69.980413375
+        ]
+      },
+      "AHA.first_accept.p95": {
+        "value": 57.79932,
+        "interval95": [
+          57.732484500000005,
+          57.867034124999996
+        ]
+      },
+      "AHA.verified_return.p95": {
+        "value": 70.58630000000001,
+        "interval95": [
+          70.5238,
+          70.6611
+        ]
+      },
+      "LPHA.first_accept.p95": {
+        "value": 33.1807,
+        "interval95": [
+          32.9839675,
+          33.38197875
+        ]
+      },
+      "LPHA.verified_return.p95": {
+        "value": 68.44741,
+        "interval95": [
+          68.22270175,
+          68.675137125
+        ]
+      },
+      "AHA-cache.first_accept.p95": {
+        "value": 57.475004999999996,
+        "interval95": [
+          57.424961125,
+          57.5331
+        ]
+      },
+      "AHA-cache.verified_return.p95": {
+        "value": 70.26320000000001,
+        "interval95": [
+          70.21455062499999,
+          70.3225775
+        ]
+      },
+      "AHA-on-demand.first_accept.p95": {
+        "value": 57.80236,
+        "interval95": [
+          57.750865000000005,
+          57.8596
+        ]
+      },
+      "AHA-on-demand.verified_return.p95": {
+        "value": 70.59403999999999,
+        "interval95": [
+          70.5393375,
+          70.6498
+        ]
+      },
+      "CRT-minus-AHA.first_accept": {
+        "value": -5.782299620000001,
+        "interval95": [
+          -5.912588276,
+          -5.6587850665
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA.verified_return": {
+        "value": -8.0571722,
+        "interval95": [
+          -8.187198349500001,
+          -7.9338959405
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA.bits": {
+        "value": 1138.24,
+        "interval95": [
+          1138.24,
+          1138.24
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-LPHA.first_accept": {
+        "value": -1.2013988200000003,
+        "interval95": [
+          -1.673417078,
+          -0.7656583580000001
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-LPHA.verified_return": {
+        "value": -25.933089059999997,
+        "interval95": [
+          -26.400822233499998,
+          -25.4990554525
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-LPHA.bits": {
+        "value": 720.3199999999997,
+        "interval95": [
+          720.3199999999997,
+          720.3199999999997
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-cache.first_accept": {
+        "value": -5.72153218,
+        "interval95": [
+          -5.8570266250000005,
+          -5.594734283500001
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-cache.verified_return": {
+        "value": -7.996022080000001,
+        "interval95": [
+          -8.131358831,
+          -7.869129257
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-cache.bits": {
+        "value": 1458.24,
+        "interval95": [
+          1458.24,
+          1458.24
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-on-demand.first_accept": {
+        "value": -14.82471758,
+        "interval95": [
+          -15.1194298735,
+          -14.552598401000001
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-on-demand.verified_return": {
+        "value": -17.0995593,
+        "interval95": [
+          -17.394156985000002,
+          -16.827477762500003
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-on-demand.bits": {
+        "value": 1138.24,
+        "interval95": [
+          1138.24,
+          1138.24
+        ],
+        "matched_n": 5000
+      }
+    },
+    "loss": {
+      "CRT.first_accept.p95": {
+        "value": 318.548945,
+        "interval95": [
+          315.71029,
+          318.8401075
+        ]
+      },
+      "CRT.verified_return.p95": {
+        "value": 329.484615,
+        "interval95": [
+          329.399220875,
+          329.5536
+        ]
+      },
+      "AHA.first_accept.p95": {
+        "value": 271.14529999999996,
+        "interval95": [
+          271.03305349999994,
+          277.03891749999997
+        ]
+      },
+      "AHA.verified_return.p95": {
+        "value": 296.340355,
+        "interval95": [
+          296.23172975,
+          296.526528875
+        ]
+      },
+      "LPHA.first_accept.p95": {
+        "value": 267.56419999999997,
+        "interval95": [
+          266.18289599999997,
+          269.2410175
+        ]
+      },
+      "LPHA.verified_return.p95": {
+        "value": 319.81313499999993,
+        "interval95": [
+          317.91110375000005,
+          323.1492
+        ]
+      },
+      "AHA-cache.first_accept.p95": {
+        "value": 269.93374,
+        "interval95": [
+          269.76662799999997,
+          276.73155625
+        ]
+      },
+      "AHA-cache.verified_return.p95": {
+        "value": 295.07101,
+        "interval95": [
+          294.971127375,
+          295.2807
+        ]
+      },
+      "AHA-on-demand.first_accept.p95": {
+        "value": 282.235295,
+        "interval95": [
+          282.17357375,
+          282.300308375
+        ]
+      },
+      "AHA-on-demand.verified_return.p95": {
+        "value": 295.034235,
+        "interval95": [
+          294.9687375,
+          295.0961075
+        ]
+      },
+      "CRT-minus-AHA.first_accept": {
+        "value": -14.52501114375656,
+        "interval95": [
+          -16.458359012717093,
+          -12.642209382340905
+        ],
+        "matched_n": 4765
+      },
+      "CRT-minus-AHA.verified_return": {
+        "value": -2.152596298673513,
+        "interval95": [
+          -3.874702873122484,
+          -0.3764789512423123
+        ],
+        "matched_n": 4674
+      },
+      "CRT-minus-AHA.bits": {
+        "value": 776.4175999999998,
+        "interval95": [
+          614.1261599999996,
+          939.4637199999996
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-LPHA.first_accept": {
+        "value": 14.564301645147857,
+        "interval95": [
+          13.496443813421903,
+          15.617473707175016
+        ],
+        "matched_n": 4802
+      },
+      "CRT-minus-LPHA.verified_return": {
+        "value": -22.180319554985022,
+        "interval95": [
+          -24.026768407024587,
+          -20.348812186276252
+        ],
+        "matched_n": 4674
+      },
+      "CRT-minus-LPHA.bits": {
+        "value": -1470.7152,
+        "interval95": [
+          -1669.1448400000002,
+          -1290.6017200000001
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-cache.first_accept": {
+        "value": -14.289615655823717,
+        "interval95": [
+          -16.16624227058079,
+          -12.359010881007523
+        ],
+        "matched_n": 4765
+      },
+      "CRT-minus-AHA-cache.verified_return": {
+        "value": -1.915887612323491,
+        "interval95": [
+          -3.6325343190366177,
+          -0.12322648920794094
+        ],
+        "matched_n": 4674
+      },
+      "CRT-minus-AHA-cache.bits": {
+        "value": 1943.8047999999997,
+        "interval95": [
+          1784.5411599999995,
+          2104.68484
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-on-demand.first_accept": {
+        "value": -60.13066923406077,
+        "interval95": [
+          -63.04145745502123,
+          -57.468520354078564
+        ],
+        "matched_n": 4674
+      },
+      "CRT-minus-AHA-on-demand.verified_return": {
+        "value": -3.301208151476252,
+        "interval95": [
+          -5.1248041742390775,
+          -1.3748932044657916
+        ],
+        "matched_n": 4674
+      },
+      "CRT-minus-AHA-on-demand.bits": {
+        "value": 1011.2111999999996,
+        "interval95": [
+          844.7418399999996,
+          1162.0445999999997
+        ],
+        "matched_n": 5000
+      }
+    },
+    "withdrawal": {
+      "CRT.first_accept.p95": {
+        "value": 301.058973,
+        "interval95": [
+          299.980278875,
+          301.93238229
+        ]
+      },
+      "CRT.verified_return.p95": {
+        "value": 311.568873,
+        "interval95": [
+          310.48893887500003,
+          312.45031736000004
+        ]
+      },
+      "AHA.first_accept.p95": {
+        "value": 288.878854,
+        "interval95": [
+          286.49603658999996,
+          290.9045114875
+        ]
+      },
+      "AHA.verified_return.p95": {
+        "value": 301.669554,
+        "interval95": [
+          299.29362409,
+          303.69160023750004
+        ]
+      },
+      "LPHA.first_accept.p95": {
+        "value": 274.468563,
+        "interval95": [
+          273.682322105,
+          275.58851080249997
+        ]
+      },
+      "LPHA.verified_return.p95": {
+        "value": 309.670763,
+        "interval95": [
+          308.9035921,
+          310.8276645099999
+        ]
+      },
+      "AHA-cache.first_accept.p95": {
+        "value": 288.608203,
+        "interval95": [
+          286.31353825499997,
+          290.66854025624997
+        ]
+      },
+      "AHA-cache.verified_return.p95": {
+        "value": 301.394603,
+        "interval95": [
+          299.10754663,
+          303.46033713125
+        ]
+      },
+      "AHA-on-demand.first_accept.p95": {
+        "value": 288.887203,
+        "interval95": [
+          286.49971309,
+          291.07164362500004
+        ]
+      },
+      "AHA-on-demand.verified_return.p95": {
+        "value": 301.674457,
+        "interval95": [
+          299.28976859,
+          303.867859875
+        ]
+      },
+      "CRT-minus-AHA.first_accept": {
+        "value": 14.098271932482147,
+        "interval95": [
+          13.632882904856238,
+          14.529617502193428
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-AHA.verified_return": {
+        "value": 11.821718480848302,
+        "interval95": [
+          11.356256511472152,
+          12.253083550313594
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-AHA.bits": {
+        "value": 3731.7008,
+        "interval95": [
+          3683.4892800000002,
+          3777.17056
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-LPHA.first_accept": {
+        "value": 26.32838760008656,
+        "interval95": [
+          26.267296339209935,
+          26.375505644471936
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-LPHA.verified_return": {
+        "value": 1.5935079420038953,
+        "interval95": [
+          1.524051616282174,
+          1.6466645976487138
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-LPHA.bits": {
+        "value": 4972.2992,
+        "interval95": [
+          4957.9532,
+          4985.53124
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-cache.first_accept": {
+        "value": 14.418622441030083,
+        "interval95": [
+          13.95346491757226,
+          14.84803716279771
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-AHA-cache.verified_return": {
+        "value": 12.141975438216836,
+        "interval95": [
+          11.67657857280448,
+          12.571531095214127
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-AHA-cache.bits": {
+        "value": 4347.444799999998,
+        "interval95": [
+          4297.957159999999,
+          4394.015839999999
+        ],
+        "matched_n": 5000
+      },
+      "CRT-minus-AHA-on-demand.first_accept": {
+        "value": 14.094939450335424,
+        "interval95": [
+          13.629689606417173,
+          14.524112734880514
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-AHA-on-demand.verified_return": {
+        "value": 11.818382514607226,
+        "interval95": [
+          11.352997714191682,
+          12.247468572287039
+        ],
+        "matched_n": 4621
+      },
+      "CRT-minus-AHA-on-demand.bits": {
+        "value": 4955.700799999999,
+        "interval95": [
+          4907.489279999998,
+          5001.170559999999
+        ],
+        "matched_n": 5000
+      }
+    }
+  },
+  "initial_pool_consumption": {
+    "loss_initiations": 5000,
+    "used_all_three": 3494,
+    "returned_on_third": 1037,
+    "entered_reissuance": 2457,
+    "neither_by_horizon": 0
+  },
+  "reissuance_required": {
+    "selector": "First-generation pool_drained after an unsuccessful third initial credential, CRT loss stratum",
+    "n": 2457,
+    "elapsed_ms": {
+      "consumption": {
+        "accept": {
+          "n": 2203,
+          "mean": 143.99458379482525,
+          "p95": 213.15050000000002
+        },
+        "return": {
+          "n": 2203,
+          "mean": 154.50920862460282,
+          "p95": 223.66899
+        }
+      },
+      "reissuance": {
+        "accept": {
+          "n": 2203,
+          "mean": 87.96303281888333,
+          "p95": 160.23050000000003
+        },
+        "return": {
+          "n": 2203,
+          "mean": 98.47765764866092,
+          "p95": 170.74899000000002
+        }
+      }
+    },
+    "by_arm": {
+      "CRT": {
+        "N": 2457,
+        "ready": {
+          "n": 2457,
+          "mean": 45.48235746845747,
+          "p95": 45.53452,
+          "wilson95": [
+            0.998438965335648,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 2313,
+          "mean": 161.01004111543452,
+          "p95": 319.03638,
+          "wilson95": [
+            0.9313968955509578,
+            0.9500089309907679
+          ]
+        },
+        "verified_return": {
+          "n": 2203,
+          "mean": 269.45536518384023,
+          "p95": 329.81348,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "full_return": {
+          "n": 2203,
+          "mean": 443.5724782115297,
+          "p95": 509.81348,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.0015610346643521083
+          ]
+        },
+        "attempts": 3.896621896621897,
+        "accepted_attempts": 1.8424908424908424,
+        "drained": 1.0,
+        "reissued": 0.8966218966218966,
+        "unused": 1.7932437932437932,
+        "failed_transmissions": 4.991045991045991,
+        "radio_up": 5049.331705331705,
+        "radio_down": 4380.210012210012,
+        "gw": 7015.553927553928,
+        "isl": 0.0,
+        "bits": 16473.255645095647,
+        "setup_share": 28.159999999999997,
+        "counts": {
+          "cold": 82,
+          "lost": 2457,
+          "attempted_recovery": 2457,
+          "remedied": 2203,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 2457,
+          "accepted_without_return": 110,
+          "returned_after_drain": 2203,
+          "returned_after_discard": 0,
+          "multiple_accepts": 899
+        },
+        "failure_reason_counts": {
+          "deadline_after_crt.request_lost": 167,
+          "deadline_after_crt.forward_lost": 69,
+          "deadline_after_crt.downlink_censored": 17,
+          "deadline_after_crt.downlink_received": 1
+        },
+        "stages": {
+          "crt.activation": 3397.8542938542937,
+          "crt.downlink": 5452.5030525030525,
+          "crt.forward": 3967.4920634920636,
+          "crt.relay": 1563.050875050875,
+          "crt.request": 1651.4774114774116,
+          "service.return": 412.71794871794873
+        },
+        "short_horizon_500": {
+          "first_accept": 2313,
+          "verified_return": 2203
+        }
+      },
+      "AHA": {
+        "N": 2457,
+        "ready": {
+          "n": 2457,
+          "mean": 36.268468945868946,
+          "p95": 36.648379999999996,
+          "wilson95": [
+            0.998438965335648,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 2276,
+          "mean": 170.83292688927943,
+          "p95": 271.10365,
+          "wilson95": [
+            0.915324858235674,
+            0.936009953477058
+          ]
+        },
+        "verified_return": {
+          "n": 2203,
+          "mean": 238.88130508397637,
+          "p95": 296.50977,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "full_return": {
+          "n": 2203,
+          "mean": 412.9984181116659,
+          "p95": 476.50977,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "native": {
+          "n": 2373,
+          "mean": 79.7102807416772,
+          "p95": 260.67467999999997,
+          "wilson95": [
+            0.9578686630557068,
+            0.9723009713168199
+          ]
+        },
+        "attempts": 5.237281237281238,
+        "accepted_attempts": 1.1334961334961335,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 5.532763532763533,
+        "radio_up": 2181.007733007733,
+        "radio_down": 5594.09361009361,
+        "gw": 0.0,
+        "isl": 6410.4322344322345,
+        "bits": 14283.453577533577,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 82,
+          "lost": 2457,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 2457,
+          "accepted_without_return": 73,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 509
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 63,
+          "deadline_after_aha.challenge_lost": 136,
+          "deadline_after_aha.vector_censored": 50,
+          "deadline_after_service.request_lost": 5
+        },
+        "stages": {
+          "aha.access.down": 1312.0,
+          "aha.access.up": 1200.0,
+          "aha.challenge": 4048.3386243386244,
+          "aha.final": 455.4236874236874,
+          "aha.vector": 6410.4322344322345,
+          "service.request": 525.5840455840456,
+          "service.return": 233.75498575498577
+        },
+        "short_horizon_500": {
+          "first_accept": 2276,
+          "verified_return": 2203
+        }
+      },
+      "LPHA": {
+        "N": 2457,
+        "ready": {
+          "n": 2457,
+          "mean": 11.184,
+          "p95": 11.184,
+          "wilson95": [
+            0.998438965335648,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 2313,
+          "mean": 141.7653085170774,
+          "p95": 277.16214,
+          "wilson95": [
+            0.9313968955509578,
+            0.9500089309907679
+          ]
+        },
+        "verified_return": {
+          "n": 2203,
+          "mean": 260.47520975941893,
+          "p95": 332.04554,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "full_return": {
+          "n": 2203,
+          "mean": 434.59232278710846,
+          "p95": 512.0455400000001,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "native": {
+          "n": 2203,
+          "mean": 237.66510281434407,
+          "p95": 309.2491,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "attempts": 5.819291819291819,
+        "accepted_attempts": 1.5535205535205536,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 4.922669922669923,
+        "radio_up": 9105.36100936101,
+        "radio_down": 7134.241758241758,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 16499.442767602766,
+        "setup_share": 259.84000000000003,
+        "counts": {
+          "cold": 82,
+          "lost": 2457,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 2457,
+          "accepted_without_return": 110,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 899
+        },
+        "failure_reason_counts": {
+          "deadline_after_lpha.request_lost": 167,
+          "deadline_after_lpha.broadcast_lost": 87
+        },
+        "stages": {
+          "lpha.broadcast": 4795.754171754172,
+          "lpha.reply": 2137.644281644282,
+          "lpha.request": 8904.517704517704,
+          "service.request": 200.84330484330485,
+          "service.return": 200.84330484330485
+        },
+        "short_horizon_500": {
+          "first_accept": 2313,
+          "verified_return": 2203
+        }
+      },
+      "AHA-cache": {
+        "N": 2457,
+        "ready": {
+          "n": 2457,
+          "mean": 35.95415885225885,
+          "p95": 36.336240000000004,
+          "wilson95": [
+            0.998438965335648,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 2276,
+          "mean": 170.55055799648505,
+          "p95": 269.84985,
+          "wilson95": [
+            0.915324858235674,
+            0.936009953477058
+          ]
+        },
+        "verified_return": {
+          "n": 2203,
+          "mean": 238.5227369950068,
+          "p95": 295.24472000000003,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "full_return": {
+          "n": 2203,
+          "mean": 412.63985002269635,
+          "p95": 475.24472000000003,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "native": {
+          "n": 2373,
+          "mean": 79.61721226295828,
+          "p95": 259.40522000000004,
+          "wilson95": [
+            0.9578686630557068,
+            0.9723009713168199
+          ]
+        },
+        "attempts": 5.249084249084249,
+        "accepted_attempts": 1.1334961334961335,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 5.543345543345543,
+        "radio_up": 2181.6849816849817,
+        "radio_down": 5601.041921041921,
+        "gw": 0.0,
+        "isl": 4745.172161172161,
+        "bits": 12625.819063899064,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 82,
+          "lost": 2457,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 2457,
+          "accepted_without_return": 73,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 509
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 63,
+          "deadline_after_aha.challenge_lost": 134,
+          "deadline_after_aha.vector_censored": 57
+        },
+        "stages": {
+          "aha.access.down": 1312.0,
+          "aha.access.up": 1200.0,
+          "aha.challenge": 4055.286935286935,
+          "aha.final": 455.7362637362637,
+          "aha.vector": 4745.172161172161,
+          "service.request": 525.9487179487179,
+          "service.return": 233.75498575498577
+        },
+        "short_horizon_500": {
+          "first_accept": 2276,
+          "verified_return": 2203
+        }
+      },
+      "AHA-on-demand": {
+        "N": 2457,
+        "ready": {
+          "n": 2457,
+          "mean": 25.032870411070412,
+          "p95": 25.388460000000002,
+          "wilson95": [
+            0.998438965335648,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 2203,
+          "mean": 228.12753831139355,
+          "p95": 282.27929,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "verified_return": {
+          "n": 2203,
+          "mean": 240.91634720835228,
+          "p95": 295.07617999999997,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "full_return": {
+          "n": 2203,
+          "mean": 415.0334602360417,
+          "p95": 475.0269,
+          "wilson95": [
+            0.8839579518148788,
+            0.9080475603703788
+          ]
+        },
+        "native": {
+          "n": 2276,
+          "mean": 154.4353525483304,
+          "p95": 272.0257,
+          "wilson95": [
+            0.915324858235674,
+            0.936009953477058
+          ]
+        },
+        "attempts": 5.216524216524217,
+        "accepted_attempts": 0.8966218966218966,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 5.337810337810338,
+        "radio_up": 2033.1982091982093,
+        "radio_down": 5502.752950752951,
+        "gw": 0.0,
+        "isl": 6385.025641025641,
+        "bits": 14018.8968009768,
+        "setup_share": 97.91999999999997,
+        "counts": {
+          "cold": 82,
+          "lost": 2457,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 2457,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 63,
+          "deadline_after_aha.vector_censored": 184,
+          "deadline_after_service.request_lost": 7
+        },
+        "stages": {
+          "aha.access.down": 1312.0,
+          "aha.access.up": 1200.0,
+          "aha.challenge": 3989.909645909646,
+          "aha.final": 387.2039072039072,
+          "aha.vector": 6385.025641025641,
+          "service.request": 445.994301994302,
+          "service.return": 200.84330484330485
+        },
+        "short_horizon_500": {
+          "first_accept": 2203,
+          "verified_return": 2203
+        }
+      }
+    }
+  },
+  "by_preparation_start": {
+    "CRT": {
+      "at_trigger": {
+        "N": 2995,
+        "ready": {
+          "n": 2941,
+          "mean": 86.38841944916695,
+          "p95": 247.2353,
+          "wilson95": [
+            0.976550378795438,
+            0.9861547323761687
+          ]
+        },
+        "first_accept": {
+          "n": 2859,
+          "mean": 162.05694929975516,
+          "p95": 305.3147118,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "verified_return": {
+          "n": 2859,
+          "mean": 172.57120711717383,
+          "p95": 315.8277918,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "full_return": {
+          "n": 2859,
+          "mean": 172.57120711717383,
+          "p95": 315.8277918,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.0012809809632966
+          ]
+        },
+        "attempts": 1.0851419031719534,
+        "accepted_attempts": 0.9545909849749583,
+        "drained": 0.027378964941569283,
+        "reissued": 0.3442404006677796,
+        "unused": 2.893489148580968,
+        "failed_transmissions": 1.13889816360601,
+        "radio_up": 1936.0961602671118,
+        "radio_down": 3078.450751252087,
+        "gw": 5049.060434056762,
+        "isl": 0.0,
+        "bits": 10091.767345575961,
+        "setup_share": 28.160000000000004,
+        "counts": {
+          "cold": 2995,
+          "lost": 989,
+          "attempted_recovery": 82,
+          "remedied": 1031,
+          "discarded": 959,
+          "reset": 0,
+          "retried": 182,
+          "accepted_without_return": 0,
+          "returned_after_drain": 72,
+          "returned_after_discard": 959,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_crt.forward_lost": 18,
+          "deadline_after_crt.request_lost": 46,
+          "no_replacement_by_horizon": 72
+        },
+        "stages": {
+          "crt.activation": 946.2437395659432,
+          "crt.downlink": 3924.1402337228715,
+          "crt.forward": 2864.622370617696,
+          "crt.relay": 1124.9202003338899,
+          "crt.request": 989.8524207011686,
+          "service.return": 213.82838063439064
+        },
+        "short_horizon_500": {
+          "first_accept": 2859,
+          "verified_return": 2859
+        }
+      },
+      "180ms_before": {
+        "N": 12005,
+        "ready": {
+          "n": 12005,
+          "mean": 45.47443995002082,
+          "p95": 45.51748,
+          "wilson95": [
+            0.9996801141197621,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 11564,
+          "mean": 111.26342889406779,
+          "p95": 293.1861375,
+          "wilson95": [
+            0.95974944357884,
+            0.9664847846055925
+          ]
+        },
+        "verified_return": {
+          "n": 11454,
+          "mean": 146.81363859184563,
+          "p95": 307.65587135,
+          "wilson95": [
+            0.9502116376446688,
+            0.9577027550456907
+          ]
+        },
+        "full_return": {
+          "n": 11454,
+          "mean": 326.81363859184563,
+          "p95": 487.65587135,
+          "wilson95": [
+            0.9502116376446688,
+            0.9577027550456907
+          ]
+        },
+        "native": {
+          "n": 0,
+          "mean": null,
+          "p95": null,
+          "wilson95": [
+            0,
+            0.000319885880238039
+          ]
+        },
+        "attempts": 1.74027488546439,
+        "accepted_attempts": 1.2413161182840484,
+        "drained": 0.19783423573511036,
+        "reissued": 0.48254893794252396,
+        "unused": 2.707371928363182,
+        "failed_transmissions": 1.1784256559766764,
+        "radio_up": 2313.0715535193667,
+        "radio_down": 3007.409579341941,
+        "gw": 4815.273635985006,
+        "isl": 0.0,
+        "bits": 10163.914768846314,
+        "setup_share": 28.16,
+        "counts": {
+          "cold": 0,
+          "lost": 3696,
+          "attempted_recovery": 2375,
+          "remedied": 5793,
+          "discarded": 3662,
+          "reset": 0,
+          "retried": 3696,
+          "accepted_without_return": 110,
+          "returned_after_drain": 2131,
+          "returned_after_discard": 3662,
+          "multiple_accepts": 1626
+        },
+        "failure_reason_counts": {
+          "deadline_after_crt.request_lost": 157,
+          "deadline_after_crt.forward_lost": 69,
+          "deadline_after_crt.downlink_censored": 17,
+          "deadline_after_crt.downlink_received": 1,
+          "no_replacement_by_horizon": 307
+        },
+        "stages": {
+          "crt.activation": 1517.519700124948,
+          "crt.downlink": 3742.4406497292794,
+          "crt.forward": 2729.354768846314,
+          "crt.relay": 1072.8329862557268,
+          "crt.request": 795.551853394419,
+          "service.return": 278.05481049562684
+        },
+        "short_horizon_500": {
+          "first_accept": 11564,
+          "verified_return": 11454
+        }
+      }
+    },
+    "AHA": {
+      "at_trigger": {
+        "N": 2995,
+        "ready": {
+          "n": 2941,
+          "mean": 77.78866436586195,
+          "p95": 243.5098,
+          "wilson95": [
+            0.976550378795438,
+            0.9861547323761687
+          ]
+        },
+        "first_accept": {
+          "n": 2859,
+          "mean": 156.40072387128365,
+          "p95": 287.8107856999998,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "verified_return": {
+          "n": 2859,
+          "mean": 169.19097752640783,
+          "p95": 300.60450569999983,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "full_return": {
+          "n": 2859,
+          "mean": 169.19097752640783,
+          "p95": 300.60450569999983,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "native": {
+          "n": 2869,
+          "mean": 138.09730768490763,
+          "p95": 276.82785439999986,
+          "wilson95": [
+            0.9501344060728611,
+            0.9645521612786172
+          ]
+        },
+        "attempts": 1.0988313856427379,
+        "accepted_attempts": 0.9545909849749583,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.3368948247078465,
+        "radio_up": 3093.61469115192,
+        "radio_down": 3096.9642737896493,
+        "gw": 0.0,
+        "isl": 1766.3198664440736,
+        "bits": 8054.818831385643,
+        "setup_share": 97.92,
+        "counts": {
+          "cold": 2995,
+          "lost": 989,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 491,
+          "retried": 181,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 5,
+          "deadline_after_aha.access.up_lost": 36,
+          "deadline_after_service.request_lost": 5,
+          "no_replacement_by_horizon": 72
+        },
+        "stages": {
+          "aha.access.down": 2031.7382303839734,
+          "aha.access.up": 2637.195325542571,
+          "aha.challenge": 851.3976627712855,
+          "aha.final": 210.6550918196995,
+          "aha.vector": 1766.3198664440736,
+          "service.request": 245.76427378964942,
+          "service.return": 213.82838063439064
+        },
+        "short_horizon_500": {
+          "first_accept": 2859,
+          "verified_return": 2859
+        }
+      },
+      "180ms_before": {
+        "N": 12005,
+        "ready": {
+          "n": 12005,
+          "mean": 36.23260722199084,
+          "p95": 36.57938,
+          "wilson95": [
+            0.9996801141197621,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 11527,
+          "mean": 115.83344713550792,
+          "p95": 271.07896,
+          "wilson95": [
+            0.9565358586998277,
+            0.9635362430002349
+          ]
+        },
+        "verified_return": {
+          "n": 11436,
+          "mean": 147.4739038152326,
+          "p95": 289.97874924999996,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "full_return": {
+          "n": 11436,
+          "mean": 327.47390381523263,
+          "p95": 469.97874924999996,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "native": {
+          "n": 11614,
+          "mean": 87.3813219158774,
+          "p95": 260.714675,
+          "wilson95": [
+            0.9641024064212248,
+            0.9704590197150592
+          ]
+        },
+        "attempts": 2.064639733444398,
+        "accepted_attempts": 1.0630570595585174,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.4148271553519367,
+        "radio_up": 1953.7406080799667,
+        "radio_down": 3336.9729279466887,
+        "gw": 0.0,
+        "isl": 2931.7884214910455,
+        "bits": 8320.421957517701,
+        "setup_share": 97.92,
+        "counts": {
+          "cold": 0,
+          "lost": 4010,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 1827,
+          "retried": 4010,
+          "accepted_without_return": 91,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1235
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.challenge_lost": 136,
+          "deadline_after_aha.vector_censored": 45,
+          "no_replacement_by_horizon": 307
+        },
+        "stages": {
+          "aha.access.down": 1511.668804664723,
+          "aha.access.up": 1382.6239067055394,
+          "aha.challenge": 1599.251645147855,
+          "aha.final": 264.2898792169929,
+          "aha.vector": 2931.7884214910455,
+          "service.request": 306.8268221574344,
+          "service.return": 226.0524781341108
+        },
+        "short_horizon_500": {
+          "first_accept": 11527,
+          "verified_return": 11436
+        }
+      }
+    },
+    "LPHA": {
+      "at_trigger": {
+        "N": 2995,
+        "ready": {
+          "n": 2903,
+          "mean": 79.75617731588011,
+          "p95": 239.6587862,
+          "wilson95": [
+            0.9624760254816701,
+            0.9748859653404244
+          ]
+        },
+        "first_accept": {
+          "n": 2866,
+          "mean": 128.01979167759941,
+          "p95": 274.63858849999997,
+          "wilson95": [
+            0.9490531590212762,
+            0.96363263567103
+          ]
+        },
+        "verified_return": {
+          "n": 2859,
+          "mean": 172.2001041790836,
+          "p95": 312.07848390000004,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "full_return": {
+          "n": 2859,
+          "mean": 172.2001041790836,
+          "p95": 312.07848390000004,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "native": {
+          "n": 2859,
+          "mean": 149.39775692479887,
+          "p95": 289.2871739,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "attempts": 1.7495826377295491,
+        "accepted_attempts": 1.0280467445742905,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.2530884808013356,
+        "radio_up": 3899.17061769616,
+        "radio_down": 3899.9612687813024,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 8058.971886477461,
+        "setup_share": 259.84000000000003,
+        "counts": {
+          "cold": 2995,
+          "lost": 990,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 674,
+          "accepted_without_return": 7,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 163
+        },
+        "failure_reason_counts": {
+          "deadline_after_lpha.broadcast_lost": 27,
+          "deadline_after_lpha.request_lost": 37,
+          "no_replacement_by_horizon": 72
+        },
+        "stages": {
+          "lpha.broadcast": 2271.540567612688,
+          "lpha.reply": 1414.5923205342237,
+          "lpha.request": 3685.3422370617695,
+          "service.request": 213.82838063439064,
+          "service.return": 213.82838063439064
+        },
+        "short_horizon_500": {
+          "first_accept": 2866,
+          "verified_return": 2859
+        }
+      },
+      "180ms_before": {
+        "N": 12005,
+        "ready": {
+          "n": 12005,
+          "mean": 11.184,
+          "p95": 11.184,
+          "wilson95": [
+            0.9996801141197621,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 11564,
+          "mean": 103.57154750354549,
+          "p95": 265.78180499999996,
+          "wilson95": [
+            0.95974944357884,
+            0.9664847846055925
+          ]
+        },
+        "verified_return": {
+          "n": 11436,
+          "mean": 166.85573580194122,
+          "p95": 309.82925275,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "full_return": {
+          "n": 11436,
+          "mean": 346.8557358019413,
+          "p95": 489.82925275,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "native": {
+          "n": 11454,
+          "mean": 139.62817357525753,
+          "p95": 286.41062895000005,
+          "wilson95": [
+            0.9502116376446688,
+            0.9577027550456907
+          ]
+        },
+        "attempts": 2.196834652228238,
+        "accepted_attempts": 1.1737609329446064,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.2438983756768014,
+        "radio_up": 4283.74843815077,
+        "radio_down": 4369.0728862973765,
+        "gw": 0.0,
+        "isl": 0.0,
+        "bits": 8912.661324448145,
+        "setup_share": 259.84000000000003,
+        "counts": {
+          "cold": 0,
+          "lost": 4010,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 0,
+          "retried": 4010,
+          "accepted_without_return": 128,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1922
+        },
+        "failure_reason_counts": {
+          "deadline_after_lpha.request_lost": 175,
+          "deadline_after_lpha.broadcast_lost": 87,
+          "no_replacement_by_horizon": 307
+        },
+        "stages": {
+          "lpha.broadcast": 2540.5947521865887,
+          "lpha.reply": 1615.0950437317783,
+          "lpha.request": 4064.506455643482,
+          "service.request": 219.24198250728864,
+          "service.return": 213.38309037900873
+        },
+        "short_horizon_500": {
+          "first_accept": 11564,
+          "verified_return": 11436
+        }
+      }
+    },
+    "AHA-cache": {
+      "at_trigger": {
+        "N": 2995,
+        "ready": {
+          "n": 2941,
+          "mean": 77.41731870112206,
+          "p95": 243.1339,
+          "wilson95": [
+            0.976550378795438,
+            0.9861547323761687
+          ]
+        },
+        "first_accept": {
+          "n": 2859,
+          "mean": 156.09419669394893,
+          "p95": 287.5510756999998,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "verified_return": {
+          "n": 2859,
+          "mean": 168.88430295487933,
+          "p95": 300.3550756999998,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "full_return": {
+          "n": 2859,
+          "mean": 168.88430295487933,
+          "p95": 300.3550756999998,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "native": {
+          "n": 2869,
+          "mean": 137.72173044545139,
+          "p95": 276.52271439999987,
+          "wilson95": [
+            0.9501344060728611,
+            0.9645521612786172
+          ]
+        },
+        "attempts": 1.1018363939899833,
+        "accepted_attempts": 0.9545909849749583,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.3382303839732888,
+        "radio_up": 3092.9682804674458,
+        "radio_down": 3097.5626043405678,
+        "gw": 0.0,
+        "isl": 1307.2534223706177,
+        "bits": 7595.70430717863,
+        "setup_share": 97.92,
+        "counts": {
+          "cold": 2995,
+          "lost": 989,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 491,
+          "retried": 182,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 10,
+          "deadline_after_aha.access.up_lost": 36,
+          "no_replacement_by_horizon": 72
+        },
+        "stages": {
+          "aha.access.down": 2031.3001669449081,
+          "aha.access.up": 2635.993322203673,
+          "aha.challenge": 852.4340567612688,
+          "aha.final": 210.91151919866445,
+          "aha.vector": 1307.2534223706177,
+          "service.request": 246.06343906510853,
+          "service.return": 213.82838063439064
+        },
+        "short_horizon_500": {
+          "first_accept": 2859,
+          "verified_return": 2859
+        }
+      },
+      "180ms_before": {
+        "N": 12005,
+        "ready": {
+          "n": 12005,
+          "mean": 35.91417024573094,
+          "p95": 36.2636,
+          "wilson95": [
+            0.9996801141197621,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 11527,
+          "mean": 115.65738439585323,
+          "p95": 269.94160999999997,
+          "wilson95": [
+            0.9565358586998277,
+            0.9635362430002349
+          ]
+        },
+        "verified_return": {
+          "n": 11436,
+          "mean": 147.29768382572578,
+          "p95": 289.698496,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "full_return": {
+          "n": 11436,
+          "mean": 327.29768382572576,
+          "p95": 469.698496,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "native": {
+          "n": 11614,
+          "mean": 87.25932032297227,
+          "p95": 259.51089105,
+          "wilson95": [
+            0.9641024064212248,
+            0.9704590197150592
+          ]
+        },
+        "attempts": 2.067555185339442,
+        "accepted_attempts": 1.0632236568096627,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.4180758017492712,
+        "radio_up": 1954.0524781341107,
+        "radio_down": 3339.106039150354,
+        "gw": 0.0,
+        "isl": 2167.9433569346106,
+        "bits": 7559.021874219075,
+        "setup_share": 97.92,
+        "counts": {
+          "cold": 0,
+          "lost": 4010,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 1827,
+          "retried": 4010,
+          "accepted_without_return": 91,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 1237
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.challenge_lost": 134,
+          "deadline_after_aha.vector_censored": 47,
+          "no_replacement_by_horizon": 307
+        },
+        "stages": {
+          "aha.access.down": 1511.668804664723,
+          "aha.access.up": 1382.6239067055394,
+          "aha.challenge": 1601.3847563515203,
+          "aha.final": 264.4338192419825,
+          "aha.vector": 2167.9433569346106,
+          "service.request": 306.9947521865889,
+          "service.return": 226.0524781341108
+        },
+        "short_horizon_500": {
+          "first_accept": 11527,
+          "verified_return": 11436
+        }
+      }
+    },
+    "AHA-on-demand": {
+      "at_trigger": {
+        "N": 2995,
+        "ready": {
+          "n": 2941,
+          "mean": 66.54651791907516,
+          "p95": 232.3133,
+          "wilson95": [
+            0.976550378795438,
+            0.9861547323761687
+          ]
+        },
+        "first_accept": {
+          "n": 2859,
+          "mean": 156.43985479118572,
+          "p95": 287.6534956999998,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "verified_return": {
+          "n": 2859,
+          "mean": 169.2300997719482,
+          "p95": 300.44630569999975,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "full_return": {
+          "n": 2859,
+          "mean": 169.2300997719482,
+          "p95": 300.44630569999975,
+          "wilson95": [
+            0.9465343179374544,
+            0.9614830072167839
+          ]
+        },
+        "native": {
+          "n": 2869,
+          "mean": 138.0854177581039,
+          "p95": 276.71757439999993,
+          "wilson95": [
+            0.9501344060728611,
+            0.9645521612786172
+          ]
+        },
+        "attempts": 1.0988313856427379,
+        "accepted_attempts": 0.9545909849749583,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.3378964941569282,
+        "radio_up": 3093.491819699499,
+        "radio_down": 3097.482470784641,
+        "gw": 0.0,
+        "isl": 1344.9696160267113,
+        "bits": 7633.863906510851,
+        "setup_share": 97.92,
+        "counts": {
+          "cold": 2995,
+          "lost": 989,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 491,
+          "retried": 181,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.access.down_lost": 18,
+          "deadline_after_aha.vector_censored": 3,
+          "deadline_after_aha.access.up_lost": 36,
+          "deadline_after_service.request_lost": 7,
+          "no_replacement_by_horizon": 72
+        },
+        "stages": {
+          "aha.access.down": 2031.7382303839734,
+          "aha.access.up": 2636.794657762938,
+          "aha.challenge": 851.9158597662771,
+          "aha.final": 210.78330550918196,
+          "aha.vector": 1344.9696160267113,
+          "service.request": 245.91385642737896,
+          "service.return": 213.82838063439064
+        },
+        "short_horizon_500": {
+          "first_accept": 2859,
+          "verified_return": 2859
+        }
+      },
+      "180ms_before": {
+        "N": 12005,
+        "ready": {
+          "n": 12005,
+          "mean": 25.000688646397336,
+          "p95": 25.343980000000002,
+          "wilson95": [
+            0.9996801141197621,
+            1
+          ]
+        },
+        "first_accept": {
+          "n": 11436,
+          "mean": 139.0993389061735,
+          "p95": 282.041525,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "verified_return": {
+          "n": 11436,
+          "mean": 151.88839422271772,
+          "p95": 294.83057499999995,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "full_return": {
+          "n": 11436,
+          "mean": 331.88839422271775,
+          "p95": 474.83057499999995,
+          "wilson95": [
+            0.9486551502941671,
+            0.9562614511335259
+          ]
+        },
+        "native": {
+          "n": 11517,
+          "mean": 111.9733261119215,
+          "p95": 271.84666000000004,
+          "wilson95": [
+            0.9556683224110172,
+            0.9627383396986751
+          ]
+        },
+        "attempts": 2.0518950437317782,
+        "accepted_attempts": 0.9526030820491462,
+        "drained": 0.0,
+        "reissued": 0.0,
+        "unused": 0.0,
+        "failed_transmissions": 1.3784256559766763,
+        "radio_up": 1902.8018325697626,
+        "radio_down": 3305.6226572261558,
+        "gw": 0.0,
+        "isl": 2511.5195335276967,
+        "bits": 7817.864023323615,
+        "setup_share": 97.92,
+        "counts": {
+          "cold": 0,
+          "lost": 4010,
+          "attempted_recovery": 0,
+          "remedied": 0,
+          "discarded": 0,
+          "reset": 1827,
+          "retried": 4010,
+          "accepted_without_return": 0,
+          "returned_after_drain": 0,
+          "returned_after_discard": 0,
+          "multiple_accepts": 0
+        },
+        "failure_reason_counts": {
+          "deadline_after_aha.final_lost": 81,
+          "deadline_after_aha.vector_censored": 181,
+          "no_replacement_by_horizon": 307
+        },
+        "stages": {
+          "aha.access.down": 1511.668804664723,
+          "aha.access.up": 1382.6239067055394,
+          "aha.challenge": 1580.570762182424,
+          "aha.final": 240.77967513536026,
+          "aha.vector": 2511.5195335276967,
+          "service.request": 279.398250728863,
+          "service.return": 213.38309037900873
+        },
+        "short_horizon_500": {
+          "first_accept": 11436,
+          "verified_return": 11436
+        }
+      }
+    }
+  }
+}
